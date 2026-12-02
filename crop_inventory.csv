@@ -1,0 +1,22 @@
+stream,basis,amount_million,dry_residue_per_basis,environmental_removal,competing_use_remaining,collection_efficiency,delivered_eur_t,source_status
+Wheat straw,harvested Mt,7.137,1.05,0.40,0.60,0.85,72,MAPA via Mercasa 2024
+Barley straw,harvested Mt,7.389,1.00,0.40,0.60,0.85,70,MAPA via Mercasa 2024
+Maize stalks and cobs,harvested Mt,3.521,0.90,0.35,0.80,0.85,75,MAPA via Mercasa 2024
+Rice straw,harvested Mt,0.5623,0.85,0.55,0.80,0.85,65,MAPA via Mercasa 2024
+Oat straw,harvested Mt,1.149,1.10,0.40,0.60,0.85,70,MAPA via Mercasa 2024
+Other cereal straw (rye triticale sorghum),harvested Mt,0.8417,1.05,0.40,0.60,0.85,70,Residual of reported 20.6 Mt cereal aggregate
+Sunflower stalks,harvested Mt,0.8497,1.40,0.45,0.80,0.80,75,MAPA via Mercasa 2024
+Other oilseed stalks,harvested Mt,0.2503,1.30,0.40,0.75,0.80,75,Residual of 1.10 Mt oilseed aggregate approximate
+Chickpea haulm,harvested Mt,0.081,0.90,0.35,0.60,0.80,75,MAPA via Mercasa 2024
+Dry pea haulm,harvested Mt,0.261,0.80,0.35,0.60,0.80,75,MAPA via Mercasa 2024
+Other pulse haulm,harvested Mt,0.20,0.90,0.35,0.60,0.80,75,Unverified placeholder excluded in strict case
+Sugar beet tops,harvested Mt,3.6754,0.08,0.45,0.75,0.80,65,MAPA via Mercasa 2024
+Potato haulm,harvested Mt,1.8374,0.07,0.35,0.80,0.75,70,MAPA via Mercasa 2024
+Olive pruning,area Mha,2.345,1.30,0.70,0.75,0.80,65,Eurostat derived 2024 area secondary source
+Vine pruning,area Mha,0.93,1.40,0.65,0.80,0.80,70,Approximate area assumption excluded in strict case
+Orchard and citrus pruning,area Mha,1.10,1.20,0.60,0.75,0.80,75,Unverified area placeholder excluded in strict case
+Olive mill pomace,oil output Mt,1.415,0.85,1.00,0.35,0.95,45,MAPA 2024-25 oil proxy distinct from pruning
+Wine pomace,wine grape Mt,4.8,0.06,1.00,0.40,0.95,45,MAPA via Mercasa 2024 grapes proxy
+Horticulture residues (tomato pepper cucurbits other vegetables),harvested Mt,12.0,0.06,0.60,0.75,0.80,60,Illustrative aggregate excluded in strict case
+Other minor field and industrial crop waste,harvested Mt,0.50,0.50,0.35,0.75,0.75,80,Unverified placeholder excluded in strict case
+Spoiled surplus hay and forage (not feed-grade),harvested Mt,0,1,1,1,0.85,75,No verified surplus inventory; excluded by zero supply

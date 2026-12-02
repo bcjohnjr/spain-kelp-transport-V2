@@ -1,4 +1,4 @@
 __pycache__/
-*.py[cod]
-data/naturalearth/
-outputs/_layers.pkl
+*.pyc
+.venv/
+outputs/

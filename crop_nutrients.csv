@@ -1,0 +1,22 @@
+stream,n_kg_t,p_kg_t,k_kg_t,status
+Wheat straw,7,0.74,9.96,Ontario agronomy proxy; P2O5 and K2O converted to elemental P and K; dry basis approximated
+Barley straw,6.5,1.13,16.6,Ontario agronomy proxy; P2O5 and K2O converted to elemental P and K; dry basis approximated
+Maize stalks and cobs,8,1.2,12,Illustrative dry-matter scenario coefficient; local assay required
+Rice straw,6,1,16,Illustrative dry-matter scenario coefficient; local assay required
+Oat straw,7,1,12,Illustrative dry-matter scenario coefficient; local assay required
+Other cereal straw (rye triticale sorghum),7,1,12,Illustrative dry-matter scenario coefficient; local assay required
+Sunflower stalks,8,1.5,20,Illustrative dry-matter scenario coefficient; local assay required
+Other oilseed stalks,9,1.5,16,Illustrative dry-matter scenario coefficient; local assay required
+Chickpea haulm,13,1.5,12,Illustrative dry-matter scenario coefficient; local assay required
+Dry pea haulm,15,1.5,14,Illustrative dry-matter scenario coefficient; local assay required
+Other pulse haulm,13,1.5,12,Illustrative dry-matter scenario coefficient; local assay required
+Sugar beet tops,18,2,25,Illustrative dry-matter scenario coefficient; local assay required
+Potato haulm,15,2,22,Illustrative dry-matter scenario coefficient; local assay required
+Olive pruning,7,1,6,Illustrative dry-matter scenario coefficient; local assay required
+Vine pruning,7,1,7,Illustrative dry-matter scenario coefficient; local assay required
+Orchard and citrus pruning,8,1.2,9,Illustrative dry-matter scenario coefficient; local assay required
+Olive mill pomace,10,1.5,12,Illustrative dry-matter scenario coefficient; local assay required
+Wine pomace,12,2,15,Illustrative dry-matter scenario coefficient; local assay required
+Horticulture residues (tomato pepper cucurbits other vegetables),15,2,20,Illustrative dry-matter scenario coefficient; local assay required
+Other minor field and industrial crop waste,8,1.5,12,Illustrative dry-matter scenario coefficient; local assay required
+Spoiled surplus hay and forage (not feed-grade),18,2,20,Illustrative dry-matter scenario coefficient; local assay required

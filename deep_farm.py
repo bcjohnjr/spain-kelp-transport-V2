@@ -125,6 +125,14 @@ def farm_cost(zone_key, band, c: FarmCost, method="depth_cycling"):
     eff_yield = z.yield_t_ha
     if z.natural_n_share >= 1.0:
         method, nut_cost = "natural", 0.0
+    elif method == "natural":
+        # V29: no supplemental delivery. Linear nitrogen-limited yield is an
+        # explicit screening assumption, not an ecological production model.
+        eff_yield = z.yield_t_ha * z.natural_n_share
+        if eff_yield <= 0:
+            raise ValueError("Natural nutrient supply must be positive")
+        base = c.base_eur_t * factor * (0.4 + 0.6 * 15.0 / eff_yield)
+        nut_cost = 0.0
     elif method == "depth_cycling" and z.depth_cycle_effect < 1.0:
         # depth cycling meets only part of the supplement; yield falls in proportion to unmet N
         unmet = (1 - z.natural_n_share) * (1 - z.depth_cycle_effect)

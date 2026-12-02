@@ -1,0 +1,123 @@
+{
+  "reactor_mwth": 250,
+  "reactor_capacity_factor": 0.9,
+  "reactor_capex_eur_kwth": 2500,
+  "reactor_life_y": 40,
+  "discount_rate": 0.04,
+  "reactor_fixed_om_frac": 0.025,
+  "reactor_variable_eur_mwhth": 8,
+  "electric_efficiency": 0.42,
+  "heat_delivery_efficiency": 0.9,
+  "htl_biocrude_mass_yield": 0.3,
+  "upgraded_mass_yield": 0.75,
+  "fuel_lhv_mj_kg": 43,
+  "hydrogen_kg_per_t_biocrude": 50,
+  "htl_heat_mwh_t": 0.6,
+  "htl_electric_mwh_t": 0.18,
+  "htl_capex_eur_per_annual_t": 650,
+  "htl_life_y": 25,
+  "htl_fixed_om_frac": 0.04,
+  "htl_variable_eur_t": 22,
+  "nutrient_replacement_eur_t": 16,
+  "soil_monitoring_eur_t": 4,
+  "nutrient_kg_t": [
+    7,
+    1.5,
+    10
+  ],
+  "soec_electric_kwh_kg": 40,
+  "soec_heat_kwh_kg": 8,
+  "soec_nonenergy_eur_kg": 0.8,
+  "water_kg_kg_h2": 12,
+  "gas_eur_mwh_lhv": 35,
+  "gas_mwh_kg": 0.056,
+  "methane_lhv_kwh_kg": 13.89,
+  "pyro_electric_kwh_kg": 13,
+  "pyro_nonenergy_eur_kg": 0.7,
+  "carbon_kg_kg_h2": 3,
+  "carbon_disposal_eur_t": 60,
+  "carbon_sale_eur_t": 0,
+  "carbon_sale_cap_kt": 0,
+  "nuclear_gco2e_kwhth": 5,
+  "gas_leakage_fraction": 0.02,
+  "methane_gwp100": 29.8,
+  "gas_other_kgco2e_kg_h2": 0.35,
+  "carbon_oxidation_fraction": 0.0,
+  "other_crop_kgco2e_t": 100,
+  "fuel_jet_share_max": 0.35,
+  "reactor_equivalent_cap_gwth": 12,
+  "fossil_liquid_value_eur_mwh": 90,
+  "gas_customs_usd_thousand": 2782531.89,
+  "gas_customs_kg": 5706810000,
+  "illustrative_eur_per_usd": 0.92,
+  "biochar_feed_fraction": 0.05,
+  "biochar_mass_yield": 0.3,
+  "htl_solid_mass_yield": 0.15,
+  "htl_aqueous_partition": [
+    0.65,
+    0.15,
+    0.75
+  ],
+  "htl_solid_partition": [
+    0.15,
+    0.7,
+    0.15
+  ],
+  "htl_aqueous_available": [
+    0.7,
+    0.7,
+    0.8
+  ],
+  "htl_solid_available": [
+    0.4,
+    0.5,
+    0.65
+  ],
+  "biochar_available_fraction": [
+    0.15,
+    0.65,
+    0.8
+  ],
+  "seaweed_dry_t_per_t": 0.02,
+  "seaweed_npk_kg_t": [
+    20,
+    2,
+    30
+  ],
+  "seaweed_available_fraction": [
+    0.6,
+    0.6,
+    0.8
+  ],
+  "mineral_eur_kg_npk": [
+    1.3,
+    2.5,
+    1.1
+  ],
+  "htl_nutrient_treatment_eur_t": 12,
+  "seaweed_delivered_eur_t": 180,
+  "biochar_processing_eur_t": 75,
+  "residue_carbon_fraction": 0.45,
+  "biochar_carbon_fraction": 0.75,
+  "hydrochar_carbon_fraction": 0.55,
+  "biochar_electric_mwh_t": 0.1,
+  "biochar_heat_mwh_t": 0.1,
+  "soc_proxy_required": false,
+  "residue_retention_fraction": 0.15,
+  "biochar_retention_fraction": 0.8,
+  "hydrochar_retention_fraction": 0.3,
+  "seaweed_carbon_fraction": 0.3,
+  "seaweed_carbon_retention_fraction": 0.15,
+  "external_biochar_carbon_fraction": 0.75,
+  "external_biochar_retention_fraction": 0.8,
+  "external_biochar_eur_t": 400,
+  "external_biochar_cap_mt": 0.6,
+  "external_biochar_npk_credit": false,
+  "mineral_embodied_kgco2e_per_kg_npk": [
+    4.0,
+    1.0,
+    0.6
+  ],
+  "include_mineral_emissions": false,
+  "fossil_carbon_soil_fraction": 0
+}
