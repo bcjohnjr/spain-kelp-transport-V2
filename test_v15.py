@@ -23,6 +23,6 @@ class TestV15(unittest.TestCase):
    self.assertAlmostEqual(float(r['reference_beur'])-float(r['system_beur']),float(r['paired_saving_beur']),8)
    self.assertAlmostEqual(float(r['lifecycle_mt'])-float(r['reference_mt']),float(r['paired_emissions_delta_mt']),8)
  def test_graphical_abstract(self):
-  with Image.open('Graphical_Abstract_V18.tif' if Path('Graphical_Abstract_V18.tif').exists() else 'Graphical_Abstract.tif') as im:
+  with Image.open('Graphical_Abstract_V20.tif' if Path('Graphical_Abstract_V20.tif').exists() else ('Graphical_Abstract_V18.tif' if Path('Graphical_Abstract_V18.tif').exists() else 'Graphical_Abstract.tif')) as im:
    self.assertEqual(im.mode,'RGB');self.assertEqual(round(im.info['dpi'][0]),600)
 if __name__=='__main__':unittest.main()

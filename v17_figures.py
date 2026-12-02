@@ -8,7 +8,7 @@ from PIL import Image
 R=Path(__file__).resolve().parent
 r=pd.read_csv(R/'v17_retention.csv').set_index('case'); e=pd.read_csv(R/'v17_uncertainty.csv');w=pd.read_csv(R/'v17_water.csv').set_index('case')
 def save(fig,name):
- fig.savefig(R/(name+'.svg'));fig.savefig(R/(name+'.tif'),dpi=600,facecolor='white');plt.close(fig)
+ fig.savefig(R/(name+'.tif'),dpi=600,facecolor='white');plt.close(fig)
  p=R/(name+'.tif');im=Image.open(p).convert('RGB');im.save(p,dpi=(600,600),compression='tiff_lzw')
 plt.rcParams.update({'font.size':9,'axes.spines.top':False,'axes.spines.right':False,'svg.fonttype':'path'})
 fig,axs=plt.subplots(2,1,figsize=(6.75,5.7),gridspec_kw={'height_ratios':[1.15,1]},layout='constrained')

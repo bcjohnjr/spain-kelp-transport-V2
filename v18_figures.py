@@ -7,7 +7,7 @@ from pathlib import Path
 plt.rcParams.update({'font.size':10,'axes.spines.top':False,'axes.spines.right':False,'svg.fonttype':'none','font.family':'DejaVu Sans','svg.hashsalt':'spain-v18'})
 s=pd.read_csv('v18_scenarios.csv').set_index('case'); m=pd.read_csv('v17_uncertainty.csv'); p=pd.read_csv('v18_price_results.csv'); c=s.loc['central']
 def save(fig,n):
- fig.tight_layout(pad=1.5);fig.savefig(f'Fig{n}.svg',bbox_inches='tight',metadata={'Date':None});fig.savefig(f'Fig{n}.tif',dpi=600,facecolor='white',bbox_inches='tight'); im=Image.open(f'Fig{n}.tif').convert('RGB');im.save(f'Fig{n}.tif',dpi=(600,600),compression='tiff_lzw');plt.close(fig)
+ fig.tight_layout(pad=1.5);fig.savefig(f'Fig{n}.tif',dpi=600,facecolor='white',bbox_inches='tight'); im=Image.open(f'Fig{n}.tif').convert('RGB');im.save(f'Fig{n}.tif',dpi=(600,600),compression='tiff_lzw');plt.close(fig)
 fig,ax=plt.subplots(figsize=(6.7,4.2)); mat=np.array([[s.loc[f'area_{a}_yield_{y}','system_beur'] for y in [5,10,15,20]] for a in [1000,5000,10000,15000,20000]]);im=ax.imshow(mat,aspect='auto',cmap='YlGnBu_r',vmin=float(mat.min()),vmax=float(mat.max()));ax.set_xticks(range(4),[5,10,15,20]);ax.set_yticks(range(5),['1,000','5,000','10,000','15,000','20,000']);ax.set_xlabel('Northern kelp yield (dry t/ha/yr)');ax.set_ylabel('National area ceiling (km²)');
 fig.colorbar(im,ax=ax,label='Annual system cost (€bn)');save(fig,1)
 fig,ax=plt.subplots(figsize=(7,4.3));labels=['Direct road/off-road','E-fuel electricity','Kelp refinery','Legacy rail','Other shared demand','HTGR process electricity']; vals=[c.direct_transport_twh,c.efuel_electricity_twh,c.kelp_refinery_electricity_twh,c.legacy_rail_twh,c.electricity_twh-c.direct_transport_twh-c.efuel_electricity_twh-c.kelp_refinery_electricity_twh-c.legacy_rail_twh,c.htgr_electric_twh];y=np.arange(len(labels));ax.barh(y,vals,color='#246c86');ax.set_yticks(y,labels);ax.invert_yaxis();ax.set_xlim(0,160);ax.set_xlabel('Electricity delivered (TWh/yr)');
@@ -29,7 +29,7 @@ from PIL import Image
 R=Path(__file__).resolve().parent
 r=pd.read_csv(R/'v17_retention.csv').set_index('case'); e=pd.read_csv(R/'v17_uncertainty.csv');w=pd.read_csv(R/'v17_water.csv').set_index('case')
 def save(fig,name):
- fig.savefig(R/(name+'.svg'));fig.savefig(R/(name+'.tif'),dpi=600,facecolor='white');plt.close(fig)
+ fig.savefig(R/(name+'.tif'),dpi=600,facecolor='white');plt.close(fig)
  p=R/(name+'.tif');im=Image.open(p).convert('RGB');im.save(p,dpi=(600,600),compression='tiff_lzw')
 plt.rcParams.update({'font.size':9,'axes.spines.top':False,'axes.spines.right':False,'svg.fonttype':'path'})
 fig,axs=plt.subplots(2,1,figsize=(6.75,5.7),gridspec_kw={'height_ratios':[1.15,1]},layout='constrained')

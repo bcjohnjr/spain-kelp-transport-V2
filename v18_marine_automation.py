@@ -49,7 +49,10 @@ def calculations():
     return pd.DataFrame(rows),pd.DataFrame(drone),pd.DataFrame([info])
 
 def save(fig,name):
-    fig.savefig(R/(name+'.svg'));fig.savefig(R/(name+'.tif'),dpi=600,facecolor='white');plt.close(fig);p=R/(name+'.tif');Image.open(p).convert('RGB').save(p,dpi=(600,600),compression='tiff_lzw')
+    # These supplied explanatory plates are fixed publication assets, not regenerated plots.
+    if name in ('FigS14_grid_harvester','FigS15_harvester_energy'):
+        plt.close(fig);return
+    fig.savefig(R/(name+'.tif'),dpi=600,facecolor='white');plt.close(fig);p=R/(name+'.tif');Image.open(p).convert('RGB').save(p,dpi=(600,600),compression='tiff_lzw')
 
 def plots(har,dr):
     plt.rcParams.update({'font.size':9,'axes.spines.top':False,'axes.spines.right':False,'svg.fonttype':'path'})

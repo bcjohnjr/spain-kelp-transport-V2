@@ -15,6 +15,6 @@ for ax,case,title in zip(axs,['connected18_hemp','summer_dryers_idle_hemp'],['a 
   y=np.array([float(x[key])/1000 for x in r]);ax.bar(m,y,bottom=bottom,label=label,color=col,width=.75);bottom+=y
  ax.set_ylim(0,260);ax.set_title(title,loc='left',fontsize=10);ax.set_ylabel('Heat (GWh/month)',fontsize=9);ax.grid(axis='y',alpha=.15);ax.set_axisbelow(True);ax.tick_params(labelsize=8);ax.spines[['top','right']].set_visible(False)
 axs[-1].set_xticks(range(1,13),['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec']);h,l=axs[0].get_legend_handles_labels();fig.legend(h,l,ncol=3,loc='upper center',bbox_to_anchor=(.5,.995),frameon=False,fontsize=8);fig.subplots_adjust(left=.13,right=.98,top=.88,bottom=.08,hspace=.28)
-fig.savefig(R/'Fig6.svg');fig.savefig(R/'Fig6.tif',dpi=600,facecolor='white');plt.close(fig)
+fig.savefig(R/'Fig6.tif',dpi=600,facecolor='white');plt.close(fig)
 with Image.open(R/'Fig6.tif') as im: im.convert('RGB').save(R/'Fig6_rgb.tif',dpi=(600,600),compression='tiff_lzw')
 (R/'Fig6_rgb.tif').replace(R/'Fig6.tif')
