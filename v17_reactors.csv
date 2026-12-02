@@ -1,0 +1,8 @@
+unit,reactor_type,net_mwe,cf,gross_twh,retained
+Almaraz I,PWR,1011,0.88,7.793596799999999,True
+Almaraz II,PWR,1006,0.88,7.7550528,True
+Ascó I,PWR,995,0.88,7.670256,True
+Ascó II,PWR,997,0.88,7.6856736,True
+Cofrentes,BWR,1064,0.88,8.2021632,True
+Trillo,PWR,1003,0.88,7.731926399999999,True
+Vandellós II,PWR,1047,0.88,8.071113599999999,True

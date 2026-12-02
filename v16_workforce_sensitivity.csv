@@ -1,0 +1,7 @@
+sector,activity,unit,low_factor,mid_factor,high_factor,low_fte,mid_fte,high_fte,status
+PV O&M,107840,FTE/MW,0.1,0.2,0.3,10784.0,21568.0,32352.0,illustrative workload factors; no Spanish calibration or net jobs claim
+onshore wind O&M,36420,FTE/MW,0.1,0.2,0.4,3642.0,7284.0,14568.0,illustrative workload factors; no Spanish calibration or net jobs claim
+kelp farm/harvest/logistics,40000000,FTE/dry t/year,0.0005,0.001,0.002,20000.0,40000.0,80000.0,illustrative workload factors; no Spanish calibration or net jobs claim
+residue collection/logistics,8127000,FTE/dry t/year,0.00025,0.0005,0.001,2031.75,4063.5,8127.0,illustrative workload factors; no Spanish calibration or net jobs claim
+fuel processing,48127000,FTE/dry t/year,5e-05,0.0001,0.0002,2406.35,4812.7,9625.4,illustrative workload factors; no Spanish calibration or net jobs claim
+eHighway O&M,3000,FTE/route km,0.05,0.1,0.2,150.0,300.0,600.0,illustrative workload factors; no Spanish calibration or net jobs claim

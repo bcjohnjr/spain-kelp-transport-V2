@@ -1,0 +1,61 @@
+case,sector,low_fte,mid_fte,high_fte
+connected18_hemp,greenhouse,2700.0,3600,4500.0
+connected18_hemp,prawn,180.0,360.0,720.0
+connected18_hemp,hemp,164.2600503584324,328.5201007168648,492.7801510752972
+connected18_hemp,MED,19.119485028398415,38.23897005679683,57.358455085195246
+connected18_hemp,SMR operations conventional proxy,594.0,1188.0,1782.0
+connected18_bamboo,greenhouse,2700.0,3600,4500.0
+connected18_bamboo,prawn,180.0,360.0,720.0
+connected18_bamboo,hemp,0,0,0
+connected18_bamboo,MED,19.11948502839841,38.23897005679682,57.35845508519523
+connected18_bamboo,SMR operations conventional proxy,594.0,1188.0,1782.0
+food_only18,greenhouse,2700.0,3600,4500.0
+food_only18,prawn,180.0,360.0,720.0
+food_only18,hemp,0.0,0.0,0.0
+food_only18,MED,7.56,15.12,22.68
+food_only18,SMR operations conventional proxy,594.0,1188.0,1782.0
+summer_dryers_half_hemp,greenhouse,2700.0,3600,4500.0
+summer_dryers_half_hemp,prawn,180.0,360.0,720.0
+summer_dryers_half_hemp,hemp,195.979246260459,391.958492520918,587.937738781377
+summer_dryers_half_hemp,MED,21.325886592399318,42.651773184798635,63.97765977719796
+summer_dryers_half_hemp,SMR operations conventional proxy,594.0,1188.0,1782.0
+summer_dryers_idle_hemp,greenhouse,2700.0,3600,4500.0
+summer_dryers_idle_hemp,prawn,180.0,360.0,720.0
+summer_dryers_idle_hemp,hemp,226.26893815271924,452.5378763054385,678.8068144581576
+summer_dryers_idle_hemp,MED,23.428571428571438,46.857142857142875,70.2857142857143
+summer_dryers_idle_hemp,SMR operations conventional proxy,594.0,1188.0,1782.0
+all36_hemp,greenhouse,5400.0,7200,9000.0
+all36_hemp,prawn,360.0,720.0,1440.0
+all36_hemp,hemp,328.5201007168648,657.0402014337296,985.5603021505945
+all36_hemp,MED,38.23897005679683,76.47794011359366,114.71691017039049
+all36_hemp,SMR operations conventional proxy,594.0,1188.0,1782.0
+all36_bamboo,greenhouse,5400.0,7200,9000.0
+all36_bamboo,prawn,360.0,720.0,1440.0
+all36_bamboo,hemp,0,0,0
+all36_bamboo,MED,38.23897005679682,76.47794011359365,114.71691017039046
+all36_bamboo,SMR operations conventional proxy,594.0,1188.0,1782.0
+all36_optimistic_food,greenhouse,5400.0,7200,9000.0
+all36_optimistic_food,prawn,900.0,1800.0,3600.0
+all36_optimistic_food,hemp,570.1855435697895,1140.371087139579,1710.5566307093684
+all36_optimistic_food,MED,55.96127436894667,111.92254873789334,167.88382310684
+all36_optimistic_food,SMR operations conventional proxy,594.0,1188.0,1782.0
+all36_expanded_heat_water,greenhouse,5400.0,7200,9000.0
+all36_expanded_heat_water,prawn,900.0,1800.0,3600.0
+all36_expanded_heat_water,hemp,815.2578686484139,1630.5157372968279,2445.7736059452413
+all36_expanded_heat_water,MED,73.35816580537818,146.71633161075636,220.07449741613453
+all36_expanded_heat_water,SMR operations conventional proxy,594.0,1188.0,1782.0
+low_grade12,greenhouse,1800.0,2400,3000.0
+low_grade12,prawn,60.0,120.0,240.0
+low_grade12,hemp,27.97803602053326,55.95607204106652,83.93410806159977
+low_grade12,MED,6.885606669473685,13.77121333894737,20.656820008421054
+low_grade12,SMR operations conventional proxy,594.0,1188.0,1782.0
+high_lift_hemp,greenhouse,2700.0,3600,4500.0
+high_lift_hemp,prawn,180.0,360.0,720.0
+high_lift_hemp,hemp,164.2600503584324,328.5201007168648,492.7801510752972
+high_lift_hemp,MED,19.119485028398415,38.23897005679683,57.358455085195246
+high_lift_hemp,SMR operations conventional proxy,594.0,1188.0,1782.0
+high_capex_hemp,greenhouse,2700.0,3600,4500.0
+high_capex_hemp,prawn,180.0,360.0,720.0
+high_capex_hemp,hemp,164.2600503584324,328.5201007168648,492.7801510752972
+high_capex_hemp,MED,19.119485028398415,38.23897005679683,57.358455085195246
+high_capex_hemp,SMR operations conventional proxy,594.0,1188.0,1782.0
