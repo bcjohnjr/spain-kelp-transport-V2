@@ -1,4 +1,4 @@
-# Spain transport energy model — V20.0
+# Spain transport energy model — V22.0
 
 The public reproducibility release is a flat directory of source code, frozen input data, numerical outputs, figures and tests. The manuscript, cover letter, highlights, referee response and author declarations are distributed separately and are not part of this repository.
 
@@ -14,7 +14,11 @@ sh RUN_SPAIN.sh
 
 Windows: `RUN_SPAIN.bat` (not tested on native Windows). **Verify the release manifest BEFORE running any regeneration.** The SHA-256 manifest attests to the untouched distribution, not to regenerated files. Figure metadata, SVG text metrics, font availability and CSV floating-point formatting can differ after regeneration. The pipeline does not require network access once dependencies are installed. `RUN_LEGACY.sh` is optional and regenerates earlier model outputs and figures; they are not current submission figures.
 
-## Current V20 analysis
+## V21 supplemental screens
+
+The national optimization is unchanged from V20. `v21_screens.py` computes finite-difference bunker import parity and the truck energy screen; the V22 correction uses 10%, 10.3% and 13% dry-matter fractions for the Chilean kelp evidence CSV, with 10% the primary literature conversion and 13% a separate model assumption. `test_v21.py` verifies all four CSVs. The 20 dry t/ha/year design target remains unchanged. See `V22_SOURCES.md`. Use this complete flat distribution as the authoritative executable release; do not merge it with an earlier project repository. Historical scripts and CSVs remain solely for required regression reproduction.
+
+## V20 national optimization (unchanged)
 
 `v20_model.py` regenerates 74 deterministic, 160 uncertainty and 21 additional retained-fleet pairs with the speculative utility-drone cost credit disabled for both arms. Vehicle premiums remain in the LP. The optimistic design is €54.184bn/year, the paired reference €55.681bn/year, and the ensemble median €84.101bn/year. All 160 draws reduce resource costs relative to the matched reference; 156 raise screening emissions; none beats the November petroleum comparator. The V18 drone-on result and engineering audit remain historical/sensitivity data only. `v20_figures.py` regenerates the current figures and graphical abstract. The nine `v20_*.csv` outputs include conditional price, vehicle and carbon comparisons and fixed-service import and truck-energy screens; these do not add new nationally optimized fuel or vehicle pathways. See `V20_SOURCES.md`. No Canadian calculation is part of this release.
 
