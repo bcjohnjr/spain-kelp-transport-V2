@@ -1,0 +1,9 @@
+fuel,period,value,unit,benchmark,url,eur_mwh_fixed_fx
+jet,2025 annual,2.114,USD/US gallon,EIA US Gulf Coast kerosene-type jet fuel FOB,https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=EER_EPJK_PF4_RGC_DPG&f=A,53.39901538740034
+jet,2026 Aug,3.724,USD/US gallon,EIA US Gulf Coast kerosene-type jet fuel FOB,https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=EER_EPJK_PF4_RGC_DPG&f=M,94.06713968906286
+jet,2026 Sep,4.388,USD/US gallon,EIA US Gulf Coast kerosene-type jet fuel FOB,https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=EER_EPJK_PF4_RGC_DPG&f=M,110.83958350043173
+jet,2026 Oct,4.483,USD/US gallon,EIA US Gulf Coast kerosene-type jet fuel FOB,https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=EER_EPJK_PF4_RGC_DPG&f=M,113.23925543127517
+marine,2025 annual,535.5,USD/t,Ship & Bunker G20 VLSFO,https://shipandbunker.com/news/emea/999370-gibraltar-2025-bunker-calls-up-36-on-the-year,43.801929302531875
+marine,2026 Aug,810.0,USD/t,Ship & Bunker G20 VLSFO,https://shipandbunker.com/news/apac/537117-analysis-singapore-bunker-sales-continue-at-record-pace-despite-hormuz-crisis,66.25501911307343
+marine,2026 Sep,862.5,USD/t,Ship & Bunker G20 VLSFO,https://staging.shipandbunker.com/news/apac/640099-analysis-singapore-bunker-sales-exceed-last-years-nine-month-record,70.5493259074393
+marine,2026 Oct,908.0,USD/t,Ship & Bunker G20 VLSFO,https://staging.shipandbunker.com/news/apac/168254-analysis-singapore-october-bunker-sales-hit-2026-as-monthly-calls-for-bunkers-pass-4000,74.27105846255638
