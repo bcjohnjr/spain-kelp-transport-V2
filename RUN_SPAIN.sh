@@ -16,6 +16,7 @@ python v18_figures.py
 python v18_marine_automation.py
 python v20_model.py
 python v20_figures.py
-python -m unittest -v test_spain test_v11 test_v12 test_v12_prices test_v14 test_v15 test_v16 test_v17 test_v18 test_v20
+python v21_screens.py
+python -m unittest -v test_spain test_v11 test_v12 test_v12_prices test_v14 test_v15 test_v16 test_v17 test_v18 test_v20 test_v21
 
 rm -f Graphical_Abstract.svg Graphical_Abstract.tif Graphical_Abstract_V17.svg Graphical_Abstract_V17.tif Graphical_Abstract_V18.svg Graphical_Abstract_V18.tif

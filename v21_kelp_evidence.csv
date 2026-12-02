@@ -1,0 +1,10 @@
+study,evidence_type,wet_t_ha_yr,assumed_dry_mass_fraction,derived_dry_t_ha_yr,not_measured_dry_yield,species,conversion_basis
+Buschmann et al. 2014,reported pilot maximum,200.0,0.1,20.0,True,Macrocystis pyrifera,illustrative literature comparison
+Buschmann et al. 2014,reported pilot maximum,200.0,0.103,20.599999999999998,True,Macrocystis pyrifera,"Bell and Kroeker 2022 wild Alaska mean, not Chilean measurement"
+Buschmann et al. 2014,reported pilot maximum,200.0,0.13,26.0,True,Macrocystis pyrifera,"inherited model logistics assumption, not Chilean measurement"
+Camus et al. 2019,reported 21-ha annual average,124.0,0.1,12.4,True,Macrocystis pyrifera,illustrative literature comparison
+Camus et al. 2019,reported 21-ha annual average,124.0,0.103,12.771999999999998,True,Macrocystis pyrifera,"Bell and Kroeker 2022 wild Alaska mean, not Chilean measurement"
+Camus et al. 2019,reported 21-ha annual average,124.0,0.13,16.12,True,Macrocystis pyrifera,"inherited model logistics assumption, not Chilean measurement"
+Correa et al. 2016,line yield extrapolated at 4 m spacing,103.25,0.1,10.325000000000001,True,Macrocystis pyrifera,illustrative literature comparison
+Correa et al. 2016,line yield extrapolated at 4 m spacing,103.25,0.103,10.634749999999999,True,Macrocystis pyrifera,"Bell and Kroeker 2022 wild Alaska mean, not Chilean measurement"
+Correa et al. 2016,line yield extrapolated at 4 m spacing,103.25,0.13,13.422500000000001,True,Macrocystis pyrifera,"inherited model logistics assumption, not Chilean measurement"
