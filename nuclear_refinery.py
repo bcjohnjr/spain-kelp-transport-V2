@@ -114,7 +114,9 @@ def nuc_eh(f=Feed(), p=Proc()):
     el = p.el_base_mwh + htl_heat * p.htl_topping_electric / 3.6 + h2_kg * p.soec_kwh_e_kg / 1000
     heat = (etoh * 1000 * p.distill_gj_per_t_etoh / 1000 + htl_heat * (1 - p.htl_topping_electric)
             + h2_kg * p.soec_kwh_th_kg * 3.6e-3 + p.ad_heat_gj)
-    out = dict(route="NUC_EH", ethanol_t=etoh, ethanol_gj=etoh * 1000 * LHV_ETOH, hc_gj=hc * 1000 * LHV_HC,
+    out = dict(distillation_heat_mwh_th=(etoh * p.distill_gj_per_t_etoh / 3.6),
+               htl_grade_heat_mwh_th=htl_heat * (1 - p.htl_topping_electric) / 3.6,
+               route="NUC_EH", ethanol_t=etoh, ethanol_gj=etoh * 1000 * LHV_ETOH, hc_gj=hc * 1000 * LHV_HC,
                jet_gj=hc * 1000 * LHV_HC * p.jet_cut, ch4_gj=ch4, el_mwh=el, heat_mwh_th=heat / 3.6,
                h2_kg=h2_kg, co2_ferm_t=etoh * 44 / 46, biocrude_t=biocrude,
                cost_eur=(p.cost_ensile + p.cost_press_hydrolysis_enzymes + p.cost_ferment_distill + p.cost_htl
@@ -132,7 +134,9 @@ def nuc_h(f=Feed(), p=Proc()):
     ch4 = (1 - f.ash) * p.aq_cod_whole * 1000 * p.aq_ch4_nm3_kgcod * p.aq_inhibition * LHV_CH4_NM3
     el = 0.09 + htl_heat * p.htl_topping_electric / 3.6 + h2_kg * p.soec_kwh_e_kg / 1000
     heat = htl_heat * (1 - p.htl_topping_electric) + h2_kg * p.soec_kwh_th_kg * 3.6e-3 + p.ad_heat_gj
-    out = dict(route="NUC_H", ethanol_t=0.0, ethanol_gj=0.0, hc_gj=hc * 1000 * LHV_HC, jet_gj=hc * 1000 * LHV_HC * p.jet_cut,
+    out = dict(distillation_heat_mwh_th=0.0,
+               htl_grade_heat_mwh_th=htl_heat * (1 - p.htl_topping_electric) / 3.6,
+               route="NUC_H", ethanol_t=0.0, ethanol_gj=0.0, hc_gj=hc * 1000 * LHV_HC, jet_gj=hc * 1000 * LHV_HC * p.jet_cut,
                ch4_gj=ch4, el_mwh=el, heat_mwh_th=heat / 3.6, h2_kg=h2_kg, co2_ferm_t=0.0, biocrude_t=biocrude,
                cost_eur=p.cost_ensile + 15 + p.cost_htl_whole + p.cost_ht + p.cost_ad + p.cost_nutrients)
     out.update(_fert(f, p))
@@ -142,7 +146,8 @@ def nuc_h(f=Feed(), p=Proc()):
 def nuc_a(f=Feed(), p=Proc()):
     vs = 1 - f.ash
     ch4_nm3 = vs * 1000 * p.ad_ch4_nm3_kgvs
-    out = dict(route="NUC_A", ethanol_t=0.0, ethanol_gj=0.0, hc_gj=0.0, jet_gj=0.0, ch4_gj=ch4_nm3 * LHV_CH4_NM3,
+    out = dict(distillation_heat_mwh_th=0.0, htl_grade_heat_mwh_th=0.0,
+               route="NUC_A", ethanol_t=0.0, ethanol_gj=0.0, hc_gj=0.0, jet_gj=0.0, ch4_gj=ch4_nm3 * LHV_CH4_NM3,
                el_mwh=0.05 + ch4_nm3 * 1.82 * 0.25e-3, heat_mwh_th=0.4 / 3.6, h2_kg=0.0,
                co2_ferm_t=ch4_nm3 * 0.82 * 1.977e-3, biocrude_t=0.0,
                cost_eur=p.cost_ensile + p.cost_ad_whole + p.cost_nutrients)

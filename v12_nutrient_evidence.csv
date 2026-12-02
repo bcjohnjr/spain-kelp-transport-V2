@@ -1,0 +1,22 @@
+stream,n_kg_t,p_kg_t,k_kg_t,n_source,p_source,k_source,original_n,original_p,original_k,dry_ratio,measured_n_sd_kg_t
+Wheat straw,8.1,1.2468571428571429,12.649142857142856,Andalusia 2026 Table 3 dry N; regional transfer,CITA 2015 grain-normalized straw export divided by assumed dry residue/grain ratio; not assay,CITA 2015 grain-normalized straw export divided by assumed dry residue/grain ratio; not assay,7.0,0.74,9.96,1.05,3.9
+Barley straw,7.3,1.3092000000000001,13.2816,Andalusia 2026 Table 3 dry N; regional transfer,CITA 2015 grain-normalized straw export divided by assumed dry residue/grain ratio; not assay,CITA 2015 grain-normalized straw export divided by assumed dry residue/grain ratio; not assay,6.5,1.13,16.6,1.0,1.9
+Maize stalks and cobs,11.7,1.2,12.0,Andalusia 2026 Table 3 dry N; regional transfer to mixed stalk/cob stream,Inherited scenario; no local assay,Inherited scenario; no local assay,8.0,1.2,12.0,0.9,2.5
+Rice straw,7.9,1.0,16.0,Andalusia 2026 Table 3 dry N; regional transfer,Inherited scenario; no local assay,Inherited scenario; no local assay,6.0,1.0,16.0,0.85,2.0
+Oat straw,9.0,1.0,12.0,Andalusia 2026 Table 3 dry N; regional transfer,Inherited scenario; no local assay,Inherited scenario; no local assay,7.0,1.0,12.0,1.1,3.2
+Other cereal straw (rye triticale sorghum),7.0,1.0,12.0,Inherited scenario; no local assay,Inherited scenario; no local assay,Inherited scenario; no local assay,7.0,1.0,12.0,1.05,0
+Sunflower stalks,14.7,1.5,20.0,Andalusia 2026 Table 3 dry N; regional transfer,Inherited scenario; no local assay,Inherited scenario; no local assay,8.0,1.5,20.0,1.4,5.9
+Other oilseed stalks,9.0,1.5,16.0,Inherited scenario; no local assay,Inherited scenario; no local assay,Inherited scenario; no local assay,9.0,1.5,16.0,1.3,0
+Chickpea haulm,13.0,1.5,12.0,Inherited scenario; no local assay,Inherited scenario; no local assay,Inherited scenario; no local assay,13.0,1.5,12.0,0.9,0
+Dry pea haulm,15.0,1.5,14.0,Inherited scenario; no local assay,Inherited scenario; no local assay,Inherited scenario; no local assay,15.0,1.5,14.0,0.8,0
+Other pulse haulm,13.0,1.5,12.0,Inherited scenario; no local assay,Inherited scenario; no local assay,Inherited scenario; no local assay,13.0,1.5,12.0,0.9,0
+Sugar beet tops,18.0,2.0,25.0,Inherited scenario; no local assay,Inherited scenario; no local assay,Inherited scenario; no local assay,18.0,2.0,25.0,0.08,0
+Potato haulm,15.0,2.0,22.0,Inherited scenario; no local assay,Inherited scenario; no local assay,Inherited scenario; no local assay,15.0,2.0,22.0,0.07,0
+Olive pruning,7.0,1.0,6.0,Inherited scenario; no local assay,Inherited scenario; no local assay,Inherited scenario; no local assay,7.0,1.0,6.0,1.3,0
+Vine pruning,7.0,1.0,7.0,Inherited scenario; no local assay,Inherited scenario; no local assay,Inherited scenario; no local assay,7.0,1.0,7.0,1.4,0
+Orchard and citrus pruning,8.0,1.2,9.0,Inherited scenario; no local assay,Inherited scenario; no local assay,Inherited scenario; no local assay,8.0,1.2,9.0,1.2,0
+Olive mill pomace,10.0,1.5,12.0,Inherited scenario; no local assay,Inherited scenario; no local assay,Inherited scenario; no local assay,10.0,1.5,12.0,0.85,0
+Wine pomace,12.0,2.0,15.0,Inherited scenario; no local assay,Inherited scenario; no local assay,Inherited scenario; no local assay,12.0,2.0,15.0,0.06,0
+Horticulture residues (tomato pepper cucurbits other vegetables),15.0,2.0,20.0,Inherited scenario; no local assay,Inherited scenario; no local assay,Inherited scenario; no local assay,15.0,2.0,20.0,0.06,0
+Other minor field and industrial crop waste,8.0,1.5,12.0,Inherited scenario; no local assay,Inherited scenario; no local assay,Inherited scenario; no local assay,8.0,1.5,12.0,0.5,0
+Spoiled surplus hay and forage (not feed-grade),18.0,2.0,20.0,Inherited scenario; no local assay,Inherited scenario; no local assay,Inherited scenario; no local assay,18.0,2.0,20.0,1.0,0

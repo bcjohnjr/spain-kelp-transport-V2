@@ -1,22 +1,17 @@
-#!/usr/bin/env python3
-"""Minimal replay / conservation assertions for the V20 addendum."""
-import json, csv, math, subprocess, sys
+import unittest
+import pandas as pd
 from pathlib import Path
-ROOT=Path(__file__).parent
-subprocess.run([sys.executable, str(ROOT/'model_v20.py')],check=True,capture_output=True,text=True)
-s=json.loads((ROOT/'outputs/V20_SUMMARY.json').read_text())
-rows=list(csv.DictReader((ROOT/'outputs/V20_CARGO_FLEET_100_YEAR_SENSITIVITY.csv').open()))
-sel=lambda kit,speed,life: next(r for r in rows if r['kit']==kit and float(r['speed_kn'])==speed and float(r['hull_lifetime_y'])==life)
-# Correction: pv+kite must carry nonzero kite/pv/storage module cost.
-r=sel('pv_kite',7,100)
-assert float(r['module_cost_meur_y'])>10, r
-assert abs(float(r['net_saving_meur_y']) - 29.85813227631416)<1e-7
-assert abs(s['best_financial_cargo_fleet']['net_saving_meur_y']-36.309926941377)<1e-7
-assert s['best_financial_cargo_fleet']['hull_lifetime_y']==100
-assert s['controls']['100yr_hull_is_sensitivity_not_guarantee']
-assert s['illustrative_autonomous_support']['fuel_energy_saved_twh']<s['baseline_v18']['harvest_support_twh_fuel_eq']
-assert s['illustrative_autonomous_support']['remaining_support_fuel_energy_twh']>2.9
-assert abs(s['controls']['harvester_pv_plus_vawt_delivered_gwh_y']-51.8361312)<1e-6
-assert all(float(q['marine_transport_twh_fuel_eq'])>=0 for q in rows)
-assert len(rows)==60
-print('V20: PASS — 9 preservation-independent functional & financial assertions')
+R=Path(__file__).resolve().parent
+class V20Test(unittest.TestCase):
+ def data(self,name):return pd.read_csv(R/name)
+ def test_no_drone_and_prior_allocation(self):
+  for new,old,n in [('v20_scenarios.csv','v18_scenarios.csv',74),('v20_uncertainty.csv','v17_uncertainty.csv',160),('v20_retention.csv','v17_retention.csv',21)]:
+   a=self.data(new).set_index('case');b=self.data(old).set_index('case');self.assertEqual(len(a),n);self.assertTrue(a.drones_net_beur.eq(0).all());self.assertLess((a.system_beur-b.system_beur+b.drones_net_beur).abs().max(),1e-7);self.assertLess((a.lifecycle_mt-b.lifecycle_mt).abs().max(),1e-7);self.assertLess((a.reference_beur-a.system_beur-a.paired_saving_beur).abs().max(),1e-8)
+ def test_primary_ensemble(self):
+  a=self.data('v20_uncertainty.csv');self.assertEqual(a.paired_saving_beur.gt(0).sum(),160);self.assertEqual(a.paired_emissions_delta_mt.gt(0).sum(),156);self.assertEqual(a.system_beur.lt(57.800893).sum(),0)
+ def test_prices(self):
+  c=self.data('v20_scenarios.csv').query("case=='central'").iloc[0];p=self.data('v20_price_results.csv');self.assertLess((p.fossil_system_beur-c.system_beur-p.net_saving_beur).abs().max(),1e-8)
+ def test_import_formula(self):
+  a=self.data('v20_import_screen.csv');self.assertEqual(len(a),96);self.assertTrue(a.screen_not_full_reoptimization.all());self.assertLess((a.import_twh-a.baseline_fossil_twh*a.service_fraction/a.relative_engine_efficiency).abs().max(),1e-9);self.assertLess((a.petroleum_beur-a.system_beur-a.net_saving_beur).abs().max(),1e-8)
+ def test_hydrogen_and_hvo(self):
+  a=self.data('v20_truck_screen.csv');self.assertLess((a.h2_break_even_eur_kg*a.h2_kg_km-a.bev_energy_eur_km).abs().max(),1e-10);b=self.data('v20_hvo_truck_screen.csv');self.assertLess((b.hvo_energy_eur_km-b.hvo_eur_mwh*b.diesel_equiv_kwh_km/1000).abs().max(),1e-10)

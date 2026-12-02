@@ -19,8 +19,10 @@ Central literature factors:
 - generic advanced biofuels: IPCC IAM median, 25 gCO2e/MJ
 - jet fossil baseline: ICAO CORSIA baseline, 89 gCO2e/MJ
 - marine fossil baseline: IMO current average GFI, 93.3 gCO2e/MJ
-- offshore macroalgal fuel: Greene et al. (2020), central 22 gCO2e/MJ;
-  reported net range 14--29 gCO2e/MJ
+- offshore macroalgal fuel: analyst-selected central 22 gCO2e/MJ;
+  Greene et al. (2020) abstract and PNNL record report 14--29, whereas
+  publisher highlights report 18--32. V29 brackets the union 14--32 and
+  does not claim to resolve the source's internal discrepancy.
 - PV/wind/nuclear/CSP electricity: harmonised NREL/IPCC lifecycle values.
 """
 
@@ -69,7 +71,7 @@ LOW_FACTORS = {
 HIGH_FACTORS = {
     "electricity": {"PV": 60.0, "Onshore wind": 15.0, "Offshore wind": 20.0, "CSP": 40.0,
                     "Nuclear (life extension)": 20.0, "Nuclear (new)": 20.0},
-    "biofuel": 36.0, "kelp": 29.0, "efuel": 25.0, "ammonia": 19.0,
+    "biofuel": 36.0, "kelp": 32.0, "efuel": 25.0, "ammonia": 19.0,
 }
 
 
@@ -110,7 +112,7 @@ def lowcarbon_lifecycle_mt(s, electricity_factors=None, fuel_factors=None):
     # Count lifecycle electricity only for direct electric end uses. Fuel-cycle
     # factors already include production energy, preventing double counting.
     direct_el = s["electricity_vehicles_rail_twh"] * e_ci * 0.001
-    fuels = sum(max(v, 0.0) * ff[k] * 0.0036 for k, v in s["fuels_twh"].items())
+    fuels = sum(max(v, 0.0) * (s["crop_factors"][k] if k in s.get("crop_factors", {}) else ff[k]) * 0.0036 for k, v in s["fuels_twh"].items())
     return direct_el + fuels
 
 

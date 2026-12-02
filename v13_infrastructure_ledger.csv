@@ -1,0 +1,22 @@
+metric,value,unit,scenario,derivation_from_v12_scenarios
+Annual system cost incl. incremental vehicle premiums,54.18909453743462,EUR bn/yr,balanced,system_beur
+Annual incremental vehicle purchase premiums,6.2917491417620095,EUR bn/yr,balanced,vehicle_premia_beur
+Annual system cost excluding incremental vehicle premiums,47.89734539567261,EUR bn/yr,balanced,system_beur minus vehicle_premia_beur
+eHighway route length,3000.0,route-km,balanced,ers_km
+eHighway annualized cost,0.5087257435024599,EUR bn/yr,balanced,ers_infra_beur
+Rail tranche 1 annualized cost,0.5241879145953776,EUR bn/yr,balanced,rail_infra_beur
+SMR heat-cascade hubs,36.0,count,balanced,smr_hubs
+SMR thermal capacity,5.040000000000001,GWth,balanced,smr_hubs times 140 MWth
+Additional HTGR process heat,2.6297991266689764,GWth,balanced,htgr_gwth
+Offshore kelp area,20000.0,km2,balanced,kelp_km2
+Kelp biomass,40.0,Mt dry/yr,balanced,kelp_dry_mt
+Agricultural residues,8.126814295,Mt dry/yr,balanced,residue_mt
+Terrestrial upgraded liquid fuels,20.748772746921873,TWh/yr,balanced,fuel_twh
+Hydrogen for upgrading,115.80710370375002,kt/yr,balanced,h2_kt
+Bamboo,0.0,Mt dry/yr,balanced,bamboo_mt
+Hemp,0.0,Mt dry/yr,balanced,hemp_mt
+Bamboo,1.464801191004678,Mt dry/yr,conditional restored bamboo,bamboo_mt
+Hemp,0.0,Mt dry/yr,conditional restored bamboo,hemp_mt
+Irrigation water,390.61365093458085,million m3/yr,conditional restored bamboo,irrigation_mm3
+Restored land,81377.84394470433,ha,conditional restored bamboo,land_ha
+Solar pumping,186.10642335690804,MW,conditional restored bamboo,solar_gw times 1000

@@ -1,0 +1,1820 @@
+{
+ "assumptions": {
+  "finance_rate": 0.04,
+  "smr": {
+   "mwth": 140.0,
+   "mwe_nameplate": 55.0,
+   "cf": 0.9,
+   "htl_mwth": 12.0,
+   "el_eff": 0.393,
+   "foak_eur_kwe": 12000.0,
+   "learning_rate": 0.1,
+   "life": 40,
+   "fom_eur_kwe": 110.0,
+   "fuel_eur_mwh": 9.0,
+   "backend_eur_mwh": 3.0,
+   "dry_t_per_hub": 200000.0,
+   "nuclear_adder": 5.0
+  },
+  "cascade": {
+   "credit_meur_hub": {
+    "downside": -5.19,
+    "central": 6.07,
+    "upside": 14.54
+   },
+   "full_hubs": 18,
+   "half_hubs": 36
+  },
+  "ers": {
+   "counts_liquid_capable": true,
+   "capex_meur_km": 2.5,
+   "om_keur_km": 25.0,
+   "life": 30,
+   "max_cov": 0.7,
+   "k0_km": 2500.0,
+   "offwire": 0.2,
+   "el_ratio": 0.5,
+   "extra_eur_mwh": 10.0
+  },
+  "rail": {
+   "el_ratio": 0.233,
+   "tranches": [
+    {
+     "name": "R1 Mercancias 30 (to ~10% modal share)",
+     "share": 0.06,
+     "capex_beur": 8.0
+    },
+    {
+     "name": "R2 Mediterranean/Atlantic corridors",
+     "share": 0.09,
+     "capex_beur": 25.0
+    },
+    {
+     "name": "R3 dedicated freight network",
+     "share": 0.1,
+     "capex_beur": 45.0
+    }
+   ],
+   "life": 40,
+   "maint_frac": 0.015,
+   "nonenergy_eur_mwh": 0.0
+  },
+  "salmon": {
+   "t_per_km2": {
+    "nor_shelf": 300.0,
+    "nor_slope": 300.0,
+    "nor_deep": 0.0
+   },
+   "tranches": [
+    [
+     40.0,
+     1.0
+    ],
+    [
+     60.0,
+     0.5
+    ]
+   ]
+  },
+  "seabass_credit_beur": 0.12327,
+  "kelp_area_cap_km2": 20000.0,
+  "drones": {
+   "capex_eur": 8000.0,
+   "life": 5,
+   "maint": 0.15,
+   "kwh_day": 0.4,
+   "el_eur_kwh": 0.12,
+   "rho0": 1.0,
+   "seed_share": 0.05,
+   "seed_avoid_max": 0.5,
+   "fuel_avoid_max": 0.25,
+   "yield_gain_max": 0.0
+  },
+  "vehicle": {
+   "car": 1000.0,
+   "van": 2000.0,
+   "bet_truck": 30000.0,
+   "ers_truck": 18000.0,
+   "life": 15
+  },
+  "harvester": {
+   "t_wet_h": 416.7,
+   "hours": 2400.0,
+   "heads_ref": 280,
+   "pv_wind_gwh_ref": 51.84,
+   "head_gwh_ref": 32.82
+  }
+ },
+ "smr_hub_flows": {
+  "thermal_twh": 1.10376,
+  "htl_twh": 0.094608,
+  "el_twh": 0.396596736
+ },
+ "summary": {
+  "central": {
+   "system_optimum": {
+    "smr_hubs": 36,
+    "ers_km": 3000,
+    "rail_tranche": 1,
+    "system_beur": 53.09716741003691,
+    "net_beur": 46.8054182682749,
+    "supplier_beur": 47.1625782682749
+   },
+   "supplier_optimum": {
+    "smr_hubs": 0,
+    "ers_km": 3500,
+    "rail_tranche": 0,
+    "supplier_beur": 46.91791611471618
+   },
+   "net_optimum": {
+    "smr_hubs": 36,
+    "ers_km": 3500,
+    "rail_tranche": 0,
+    "net_beur": 46.69167570327201
+   },
+   "reference_no_additions_system_beur": 61.60492060106635,
+   "saving_vs_reference_beur": 8.507753191029437,
+   "best_without_smr": {
+    "ers_km": 3000,
+    "rail_tranche": 1,
+    "system_beur": 53.13013782148108
+   },
+   "smr_value_beur": 0.032970411444168235,
+   "plateau_1pct": {
+    "n": 336,
+    "smr_hubs": [
+     0,
+     72
+    ],
+    "ers_km": [
+     2500,
+     6000
+    ],
+    "rail_tranche": [
+     0,
+     1
+    ]
+   }
+  },
+  "smr_cost_high": {
+   "system_optimum": {
+    "smr_hubs": 0,
+    "ers_km": 3000,
+    "rail_tranche": 1,
+    "system_beur": 53.13013782148108,
+    "net_beur": 46.83838867971907,
+    "supplier_beur": 47.031658679719065
+   },
+   "supplier_optimum": {
+    "smr_hubs": 0,
+    "ers_km": 3500,
+    "rail_tranche": 0,
+    "supplier_beur": 46.91791611471618
+   },
+   "net_optimum": {
+    "smr_hubs": 0,
+    "ers_km": 3500,
+    "rail_tranche": 0,
+    "net_beur": 46.72464611471618
+   },
+   "reference_no_additions_system_beur": 61.60492060106635,
+   "saving_vs_reference_beur": 8.474782779585269,
+   "best_without_smr": {
+    "ers_km": 3000,
+    "rail_tranche": 1,
+    "system_beur": 53.13013782148108
+   },
+   "smr_value_beur": 0.0,
+   "plateau_1pct": {
+    "n": 110,
+    "smr_hubs": [
+     0,
+     39
+    ],
+    "ers_km": [
+     2500,
+     6000
+    ],
+    "rail_tranche": [
+     0,
+     1
+    ]
+   }
+  },
+  "smr_cost_low": {
+   "system_optimum": {
+    "smr_hubs": 72,
+    "ers_km": 3000,
+    "rail_tranche": 1,
+    "system_beur": 52.660247062866304,
+    "net_beur": 46.36849792110429,
+    "supplier_beur": 46.72565792110429
+   },
+   "supplier_optimum": {
+    "smr_hubs": 72,
+    "ers_km": 3500,
+    "rail_tranche": 0,
+    "supplier_beur": 46.60766041515871
+   },
+   "net_optimum": {
+    "smr_hubs": 72,
+    "ers_km": 3500,
+    "rail_tranche": 0,
+    "net_beur": 46.25050041515871
+   },
+   "reference_no_additions_system_beur": 61.60492060106635,
+   "saving_vs_reference_beur": 8.944673538200043,
+   "best_without_smr": {
+    "ers_km": 3000,
+    "rail_tranche": 1,
+    "system_beur": 53.13013782148108
+   },
+   "smr_value_beur": 0.46989075861477403,
+   "plateau_1pct": {
+    "n": 257,
+    "smr_hubs": [
+     0,
+     72
+    ],
+    "ers_km": [
+     2500,
+     6000
+    ],
+    "rail_tranche": [
+     0,
+     1
+    ]
+   }
+  },
+  "cascade_downside": {
+   "system_optimum": {
+    "smr_hubs": 0,
+    "ers_km": 3000,
+    "rail_tranche": 1,
+    "system_beur": 53.13013782148108,
+    "net_beur": 46.83838867971907,
+    "supplier_beur": 47.031658679719065
+   },
+   "supplier_optimum": {
+    "smr_hubs": 0,
+    "ers_km": 3500,
+    "rail_tranche": 0,
+    "supplier_beur": 46.91791611471618
+   },
+   "net_optimum": {
+    "smr_hubs": 0,
+    "ers_km": 3500,
+    "rail_tranche": 0,
+    "net_beur": 46.72464611471618
+   },
+   "reference_no_additions_system_beur": 61.60492060106635,
+   "saving_vs_reference_beur": 8.474782779585269,
+   "best_without_smr": {
+    "ers_km": 3000,
+    "rail_tranche": 1,
+    "system_beur": 53.13013782148108
+   },
+   "smr_value_beur": 0.0,
+   "plateau_1pct": {
+    "n": 214,
+    "smr_hubs": [
+     0,
+     72
+    ],
+    "ers_km": [
+     2500,
+     6000
+    ],
+    "rail_tranche": [
+     0,
+     1
+    ]
+   }
+  },
+  "cascade_upside": {
+   "system_optimum": {
+    "smr_hubs": 36,
+    "ers_km": 3000,
+    "rail_tranche": 1,
+    "system_beur": 52.86847741003691,
+    "net_beur": 46.5767282682749,
+    "supplier_beur": 47.1625782682749
+   },
+   "supplier_optimum": {
+    "smr_hubs": 0,
+    "ers_km": 3500,
+    "rail_tranche": 0,
+    "supplier_beur": 46.91791611471618
+   },
+   "net_optimum": {
+    "smr_hubs": 36,
+    "ers_km": 3500,
+    "rail_tranche": 0,
+    "net_beur": 46.46298570327201
+   },
+   "reference_no_additions_system_beur": 61.60492060106635,
+   "saving_vs_reference_beur": 8.736443191029437,
+   "best_without_smr": {
+    "ers_km": 3000,
+    "rail_tranche": 1,
+    "system_beur": 53.13013782148108
+   },
+   "smr_value_beur": 0.2616604114441685,
+   "plateau_1pct": {
+    "n": 308,
+    "smr_hubs": [
+     0,
+     72
+    ],
+    "ers_km": [
+     2500,
+     6000
+    ],
+    "rail_tranche": [
+     0,
+     1
+    ]
+   }
+  },
+  "ers_cost_high": {
+   "system_optimum": {
+    "smr_hubs": 36,
+    "ers_km": 3000,
+    "rail_tranche": 1,
+    "system_beur": 53.40240285613839,
+    "net_beur": 47.110653714376376,
+    "supplier_beur": 47.467813714376376
+   },
+   "supplier_optimum": {
+    "smr_hubs": 0,
+    "ers_km": 3000,
+    "rail_tranche": 0,
+    "supplier_beur": 47.24700893066511
+   },
+   "net_optimum": {
+    "smr_hubs": 36,
+    "ers_km": 3000,
+    "rail_tranche": 0,
+    "net_beur": 47.020768519220944
+   },
+   "reference_no_additions_system_beur": 61.60492060106635,
+   "saving_vs_reference_beur": 8.20251774492796,
+   "best_without_smr": {
+    "ers_km": 3000,
+    "rail_tranche": 1,
+    "system_beur": 53.435373267582555
+   },
+   "smr_value_beur": 0.032970411444168235,
+   "plateau_1pct": {
+    "n": 219,
+    "smr_hubs": [
+     0,
+     72
+    ],
+    "ers_km": [
+     2500,
+     4500
+    ],
+    "rail_tranche": [
+     0,
+     1
+    ]
+   }
+  },
+  "ers_cost_low": {
+   "system_optimum": {
+    "smr_hubs": 36,
+    "ers_km": 3000,
+    "rail_tranche": 1,
+    "system_beur": 52.92367711263593,
+    "net_beur": 46.63192797087392,
+    "supplier_beur": 46.98908797087392
+   },
+   "supplier_optimum": {
+    "smr_hubs": 0,
+    "ers_km": 3500,
+    "rail_tranche": 0,
+    "supplier_beur": 46.71551076774836
+   },
+   "net_optimum": {
+    "smr_hubs": 36,
+    "ers_km": 3500,
+    "rail_tranche": 0,
+    "net_beur": 46.489270356304196
+   },
+   "reference_no_additions_system_beur": 61.60492060106635,
+   "saving_vs_reference_beur": 8.681243488430418,
+   "best_without_smr": {
+    "ers_km": 3000,
+    "rail_tranche": 1,
+    "system_beur": 52.9566475240801
+   },
+   "smr_value_beur": 0.032970411444168235,
+   "plateau_1pct": {
+    "n": 461,
+    "smr_hubs": [
+     0,
+     72
+    ],
+    "ers_km": [
+     2500,
+     7000
+    ],
+    "rail_tranche": [
+     0,
+     1
+    ]
+   }
+  },
+  "truck_premia_low": {
+   "system_optimum": {
+    "smr_hubs": 36,
+    "ers_km": 3500,
+    "rail_tranche": 0,
+    "system_beur": 51.60934080409195,
+    "net_beur": 46.69167570327201,
+    "supplier_beur": 47.04883570327201
+   },
+   "supplier_optimum": {
+    "smr_hubs": 0,
+    "ers_km": 3500,
+    "rail_tranche": 0,
+    "supplier_beur": 46.91791611471618
+   },
+   "net_optimum": {
+    "smr_hubs": 36,
+    "ers_km": 3500,
+    "rail_tranche": 0,
+    "net_beur": 46.69167570327201
+   },
+   "reference_no_additions_system_beur": 60.5805040695489,
+   "saving_vs_reference_beur": 8.971163265456951,
+   "best_without_smr": {
+    "ers_km": 3500,
+    "rail_tranche": 0,
+    "system_beur": 51.64231121553612
+   },
+   "smr_value_beur": 0.032970411444168235,
+   "plateau_1pct": {
+    "n": 346,
+    "smr_hubs": [
+     0,
+     72
+    ],
+    "ers_km": [
+     2500,
+     6500
+    ],
+    "rail_tranche": [
+     0,
+     1
+    ]
+   }
+  },
+  "truck_premia_high": {
+   "system_optimum": {
+    "smr_hubs": 36,
+    "ers_km": 3000,
+    "rail_tranche": 1,
+    "system_beur": 55.793431720990824,
+    "net_beur": 46.8054182682749,
+    "supplier_beur": 47.1625782682749
+   },
+   "supplier_optimum": {
+    "smr_hubs": 0,
+    "ers_km": 3500,
+    "rail_tranche": 0,
+    "supplier_beur": 46.91791611471618
+   },
+   "net_optimum": {
+    "smr_hubs": 36,
+    "ers_km": 3500,
+    "rail_tranche": 0,
+    "net_beur": 46.69167570327201
+   },
+   "reference_no_additions_system_beur": 63.65375366410124,
+   "saving_vs_reference_beur": 7.860321943110414,
+   "best_without_smr": {
+    "ers_km": 3000,
+    "rail_tranche": 1,
+    "system_beur": 55.82640213243499
+   },
+   "smr_value_beur": 0.032970411444168235,
+   "plateau_1pct": {
+    "n": 316,
+    "smr_hubs": [
+     0,
+     72
+    ],
+    "ers_km": [
+     2500,
+     6000
+    ],
+    "rail_tranche": [
+     0,
+     2
+    ]
+   }
+  },
+  "rail_capex_x1.5": {
+   "system_optimum": {
+    "smr_hubs": 36,
+    "ers_km": 3000,
+    "rail_tranche": 0,
+    "system_beur": 53.17732892986241,
+    "net_beur": 46.71553307311947,
+    "supplier_beur": 47.07269307311947
+   },
+   "supplier_optimum": {
+    "smr_hubs": 0,
+    "ers_km": 3500,
+    "rail_tranche": 0,
+    "supplier_beur": 46.91791611471618
+   },
+   "net_optimum": {
+    "smr_hubs": 36,
+    "ers_km": 3500,
+    "rail_tranche": 0,
+    "net_beur": 46.69167570327201
+   },
+   "reference_no_additions_system_beur": 61.60492060106635,
+   "saving_vs_reference_beur": 8.427591671203935,
+   "best_without_smr": {
+    "ers_km": 3000,
+    "rail_tranche": 0,
+    "system_beur": 53.21029934130658
+   },
+   "smr_value_beur": 0.032970411444168235,
+   "plateau_1pct": {
+    "n": 306,
+    "smr_hubs": [
+     0,
+     72
+    ],
+    "ers_km": [
+     2500,
+     6500
+    ],
+    "rail_tranche": [
+     0,
+     1
+    ]
+   }
+  },
+  "rail_logistics_saving": {
+   "system_optimum": {
+    "smr_hubs": 36,
+    "ers_km": 3000,
+    "rail_tranche": 1,
+    "system_beur": 52.84680015118091,
+    "net_beur": 46.5550510094189,
+    "supplier_beur": 46.9122110094189
+   },
+   "supplier_optimum": {
+    "smr_hubs": 0,
+    "ers_km": 3000,
+    "rail_tranche": 1,
+    "supplier_beur": 46.78129142086306
+   },
+   "net_optimum": {
+    "smr_hubs": 36,
+    "ers_km": 3000,
+    "rail_tranche": 1,
+    "net_beur": 46.5550510094189
+   },
+   "reference_no_additions_system_beur": 61.60492060106635,
+   "saving_vs_reference_beur": 8.758120449885439,
+   "best_without_smr": {
+    "ers_km": 3000,
+    "rail_tranche": 1,
+    "system_beur": 52.879770562625076
+   },
+   "smr_value_beur": 0.032970411444168235,
+   "plateau_1pct": {
+    "n": 298,
+    "smr_hubs": [
+     0,
+     72
+    ],
+    "ers_km": [
+     2500,
+     6000
+    ],
+    "rail_tranche": [
+     0,
+     2
+    ]
+   }
+  },
+  "rail_logistics_penalty": {
+   "system_optimum": {
+    "smr_hubs": 36,
+    "ers_km": 3000,
+    "rail_tranche": 0,
+    "system_beur": 53.17732892986241,
+    "net_beur": 46.71553307311947,
+    "supplier_beur": 47.07269307311947
+   },
+   "supplier_optimum": {
+    "smr_hubs": 0,
+    "ers_km": 3500,
+    "rail_tranche": 0,
+    "supplier_beur": 46.91791611471618
+   },
+   "net_optimum": {
+    "smr_hubs": 36,
+    "ers_km": 3500,
+    "rail_tranche": 0,
+    "net_beur": 46.69167570327201
+   },
+   "reference_no_additions_system_beur": 61.60492060106635,
+   "saving_vs_reference_beur": 8.427591671203935,
+   "best_without_smr": {
+    "ers_km": 3000,
+    "rail_tranche": 0,
+    "system_beur": 53.21029934130658
+   },
+   "smr_value_beur": 0.032970411444168235,
+   "plateau_1pct": {
+    "n": 310,
+    "smr_hubs": [
+     0,
+     72
+    ],
+    "ers_km": [
+     2500,
+     6500
+    ],
+    "rail_tranche": [
+     0,
+     1
+    ]
+   }
+  },
+  "finance_7pct": {
+   "system_optimum": {
+    "smr_hubs": 0,
+    "ers_km": 3000,
+    "rail_tranche": 0,
+    "system_beur": 61.8725772996906,
+    "net_beur": 53.98440995395753,
+    "supplier_beur": 54.17767995395753
+   },
+   "supplier_optimum": {
+    "smr_hubs": 0,
+    "ers_km": 3500,
+    "rail_tranche": 0,
+    "supplier_beur": 54.16619273408048
+   },
+   "net_optimum": {
+    "smr_hubs": 0,
+    "ers_km": 3500,
+    "rail_tranche": 0,
+    "net_beur": 53.972922734080484
+   },
+   "reference_no_additions_system_beur": 72.0967736790869,
+   "saving_vs_reference_beur": 10.224196379396297,
+   "best_without_smr": {
+    "ers_km": 3000,
+    "rail_tranche": 0,
+    "system_beur": 61.8725772996906
+   },
+   "smr_value_beur": 0.0,
+   "plateau_1pct": {
+    "n": 250,
+    "smr_hubs": [
+     0,
+     72
+    ],
+    "ers_km": [
+     2500,
+     6000
+    ],
+    "rail_tranche": [
+     0,
+     1
+    ]
+   }
+  },
+  "kelp_yield_15": {
+   "system_optimum": {
+    "smr_hubs": 36,
+    "ers_km": 3000,
+    "rail_tranche": 1,
+    "system_beur": 55.63626567534915,
+    "net_beur": 49.34451653358714,
+    "supplier_beur": 49.70167653358714
+   },
+   "supplier_optimum": {
+    "smr_hubs": 0,
+    "ers_km": 3500,
+    "rail_tranche": 0,
+    "supplier_beur": 49.52555302345051
+   },
+   "net_optimum": {
+    "smr_hubs": 36,
+    "ers_km": 3500,
+    "rail_tranche": 0,
+    "net_beur": 49.299312612006354
+   },
+   "reference_no_additions_system_beur": 66.20795214660897,
+   "saving_vs_reference_beur": 10.571686471259824,
+   "best_without_smr": {
+    "ers_km": 3000,
+    "rail_tranche": 1,
+    "system_beur": 55.66923608679331
+   },
+   "smr_value_beur": 0.03297041144416113,
+   "plateau_1pct": {
+    "n": 304,
+    "smr_hubs": [
+     0,
+     72
+    ],
+    "ers_km": [
+     2500,
+     6000
+    ],
+    "rail_tranche": [
+     0,
+     1
+    ]
+   }
+  },
+  "no_salmon_margin": {
+   "system_optimum": {
+    "smr_hubs": 36,
+    "ers_km": 3000,
+    "rail_tranche": 1,
+    "system_beur": 53.16716741003691,
+    "net_beur": 46.8754182682749,
+    "supplier_beur": 47.1625782682749
+   },
+   "supplier_optimum": {
+    "smr_hubs": 0,
+    "ers_km": 3500,
+    "rail_tranche": 0,
+    "supplier_beur": 46.91791611471618
+   },
+   "net_optimum": {
+    "smr_hubs": 36,
+    "ers_km": 3500,
+    "rail_tranche": 0,
+    "net_beur": 46.76167570327201
+   },
+   "reference_no_additions_system_beur": 61.67492060106635,
+   "saving_vs_reference_beur": 8.507753191029437,
+   "best_without_smr": {
+    "ers_km": 3000,
+    "rail_tranche": 1,
+    "system_beur": 53.20013782148108
+   },
+   "smr_value_beur": 0.032970411444168235,
+   "plateau_1pct": {
+    "n": 336,
+    "smr_hubs": [
+     0,
+     72
+    ],
+    "ers_km": [
+     2500,
+     6000
+    ],
+    "rail_tranche": [
+     0,
+     1
+    ]
+   }
+  },
+  "ers_not_liquid_capable": {
+   "system_optimum": {
+    "smr_hubs": 30,
+    "ers_km": 0,
+    "rail_tranche": 2,
+    "system_beur": 60.6896866382136,
+    "net_beur": 55.73787431967641,
+    "supplier_beur": 56.076824319676405
+   },
+   "supplier_optimum": {
+    "smr_hubs": 0,
+    "ers_km": 0,
+    "rail_tranche": 2,
+    "supplier_beur": 55.95032329738765
+   },
+   "net_optimum": {
+    "smr_hubs": 30,
+    "ers_km": 0,
+    "rail_tranche": 2,
+    "net_beur": 55.73787431967641
+   },
+   "reference_no_additions_system_beur": 61.60492060106635,
+   "saving_vs_reference_beur": 0.9152339628527457,
+   "best_without_smr": {
+    "ers_km": 0,
+    "rail_tranche": 2,
+    "system_beur": 60.70886561592484
+   },
+   "smr_value_beur": 0.019178977711241885,
+   "plateau_1pct": {
+    "n": 262,
+    "smr_hubs": [
+     0,
+     72
+    ],
+    "ers_km": [
+     0,
+     3500
+    ],
+    "rail_tranche": [
+     1,
+     2
+    ]
+   }
+  },
+  "kelp_area_30000": {
+   "system_optimum": {
+    "smr_hubs": 36,
+    "ers_km": 3000,
+    "rail_tranche": 1,
+    "system_beur": 53.09716741003691,
+    "net_beur": 46.8054182682749,
+    "supplier_beur": 47.1625782682749
+   },
+   "supplier_optimum": {
+    "smr_hubs": 0,
+    "ers_km": 3500,
+    "rail_tranche": 0,
+    "supplier_beur": 46.91791611471618
+   },
+   "net_optimum": {
+    "smr_hubs": 36,
+    "ers_km": 3500,
+    "rail_tranche": 0,
+    "net_beur": 46.69167570327201
+   },
+   "reference_no_additions_system_beur": 58.74573002647759,
+   "saving_vs_reference_beur": 5.648562616440678,
+   "best_without_smr": {
+    "ers_km": 3000,
+    "rail_tranche": 1,
+    "system_beur": 53.13013782148108
+   },
+   "smr_value_beur": 0.032970411444168235,
+   "plateau_1pct": {
+    "n": 336,
+    "smr_hubs": [
+     0,
+     72
+    ],
+    "ers_km": [
+     2500,
+     6000
+    ],
+    "rail_tranche": [
+     0,
+     1
+    ]
+   }
+  },
+  "open_rules_methane_allowed": {
+   "system_optimum": {
+    "smr_hubs": 36,
+    "ers_km": 500,
+    "rail_tranche": 0,
+    "system_beur": 48.90800299212671,
+    "net_beur": 41.175591991574386,
+    "supplier_beur": 41.532751991574386
+   },
+   "supplier_optimum": {
+    "smr_hubs": 0,
+    "ers_km": 500,
+    "rail_tranche": 0,
+    "supplier_beur": 41.40183240301856
+   },
+   "net_optimum": {
+    "smr_hubs": 36,
+    "ers_km": 500,
+    "rail_tranche": 0,
+    "net_beur": 41.175591991574386
+   },
+   "reference_no_additions_system_beur": 49.89757778832077,
+   "saving_vs_reference_beur": 0.9895747961940558,
+   "best_without_smr": {
+    "ers_km": 500,
+    "rail_tranche": 0,
+    "system_beur": 48.94097340357089
+   },
+   "smr_value_beur": 0.03297041144417534,
+   "plateau_1pct": {
+    "n": 293,
+    "smr_hubs": [
+     0,
+     72
+    ],
+    "ers_km": [
+     0,
+     3000
+    ],
+    "rail_tranche": [
+     0,
+     1
+    ]
+   }
+  }
+ },
+ "detail": {
+  "sweet_spot": {
+   "smr_hubs": 36,
+   "ers_km": 3000,
+   "rail_tranche": 1,
+   "rail_share_cap": 0.06,
+   "lp_energy_beur": 45.05600769017993,
+   "smr_fixed_beur": 1.1976265744416401,
+   "smr_capex_beur": 16.002394040880834,
+   "ers_infra_beur": 0.5087257435024599,
+   "rail_infra_beur": 0.5241879145953776,
+   "rail_capex_beur": 8.0,
+   "drones_net_beur": -0.12396965444451259,
+   "rail_nonenergy_beur": 0.0,
+   "supplier_beur": 47.1625782682749,
+   "salmon_margin_beur": 0.07,
+   "cascade_credit_beur": 0.16389,
+   "seabass_credit_beur": 0.12327,
+   "net_beur": 46.8054182682749,
+   "vehicle_premia_beur": 6.2917491417620095,
+   "vehicle_premia_ers_beur": 1.1555418475516797,
+   "system_beur": 53.09716741003691,
+   "fossil_oct2026_beur": 66.51837991905556,
+   "fossil_2025_beur": 39.85629441966667,
+   "kelp_km2": 19294.753169631782,
+   "kelp_dry_mt": 38.589506339263565,
+   "kelp_wet_mt": 296.8423564558736,
+   "kelp_hc_twh": 73.28610327902223,
+   "kelp_atlantic_km2": 19294.753169631782,
+   "kelp_canary_km2": 0.0,
+   "kelp_med_km2": 0.0,
+   "kelp_nor_shelf_slope_km2": 3189.6000000000004,
+   "salmon_kt": 100.0,
+   "smr_el_twh": 14.277482496000001,
+   "smr_heat_twh": 3.405888,
+   "ers_service_twh": 59.430611950666666,
+   "ers_coverage": 0.48916405166145843,
+   "rail_service_twh": 7.586886632,
+   "bet_service_twh": 59.430611950666666,
+   "truck_liquid_twh": 0,
+   "electricity_twh": 261.428607856114,
+   "pv_gw": 90.13414002701344,
+   "onshore_gw": 36.05962992541996,
+   "offshore_gw": 0.0,
+   "new_nuclear_gw": 0.14034772609754137,
+   "heat_pump_twh": 10.641339362765082,
+   "nuclear_steam_twh": 3.688338241843388,
+   "drones_per_km2": 1.54184349367099,
+   "drones_units": 29749,
+   "harvester_units": 296.81861096699623,
+   "harvester_heads": 296.81861096699623,
+   "lifecycle_mt": 20.31068492315579,
+   "fossil_lifecycle_mt": 184.3285025784,
+   "reduction_pct": 88.98125648554156,
+   "avoided_mt": 164.0178176552442,
+   "lifecycle_low_mt": 13.262170178467823,
+   "lifecycle_high_mt": 32.392399055772145,
+   "reduction_low_pct": 82.42680941760769,
+   "reduction_high_pct": 92.80514408083631,
+   "direct_co2_fossil_mt": 147.38099186961114,
+   "baseline_2025_lifecycle_mt": 197.357436804,
+   "avoided_vs_2025_mt": 177.04675188084423,
+   "reduction_vs_2025_pct": 89.70868022403089,
+   "ammonia_twh": 49.46929166666667,
+   "efuel_ft_twh": 0.0,
+   "methanol_twh": 28.268166666666673,
+   "drones": {
+    "per_km2": 1.54184349367099,
+    "units": 29749,
+    "unit_cost_eur_yr": 3014.5369079442703,
+    "saturation_benefit_eur_km2": 14087.525873813447,
+    "gross_benefit_beur": 0.21365058894650207,
+    "cost_beur": 0.08968093450198947,
+    "net_beur": -0.12396965444451259,
+    "fuel_avoided_twh": 0.9715004266459388
+   },
+   "ghg_by_segment": {
+    "ldv_gasoline": {
+     "fossil_mt": 28.0660380336,
+     "lowcarbon_mt": 0.8724367295019428,
+     "avoided_mt": 27.19360130409806,
+     "reduction_pct": 96.89148597155936
+    },
+    "ldv_diesel": {
+     "fossil_mt": 45.36958205936,
+     "lowcarbon_mt": 1.7060320439033414,
+     "avoided_mt": 43.66355001545666,
+     "reduction_pct": 96.23970077204761
+    },
+    "hdv": {
+     "fossil_mt": 41.87961420864,
+     "lowcarbon_mt": 3.0591945838151253,
+     "avoided_mt": 38.82041962482487,
+     "reduction_pct": 92.69526560446681
+    },
+    "offroad": {
+     "fossil_mt": 15.032800000000002,
+     "lowcarbon_mt": 4.448342510730007,
+     "avoided_mt": 10.584457489269994,
+     "reduction_pct": 70.40908872112975
+    },
+    "aviation": {
+     "fossil_mt": 22.3314288768,
+     "lowcarbon_mt": 6.830817350268389,
+     "avoided_mt": 15.50061152653161,
+     "reduction_pct": 69.41164227352739
+    },
+    "shipping": {
+     "fossil_mt": 31.649039399999996,
+     "lowcarbon_mt": 3.268889028407678,
+     "avoided_mt": 28.38015037159232,
+     "reduction_pct": 89.67144314526121
+    },
+    "rail_el": {
+     "fossil_mt": 0.0,
+     "lowcarbon_mt": 0.12497267652930553,
+     "avoided_mt": -0.12497267652930553,
+     "reduction_pct": 0.0
+    }
+   },
+   "end_use_twh": {
+    "ldv_gasoline|bev": 84.740453,
+    "ldv_diesel|bev": 136.98545307777778,
+    "hdv|bet": 59.430611950666666,
+    "hdv|ers_wire": 47.544489560533336,
+    "hdv|ers_off": 11.88612239013333,
+    "hdv|rail": 7.586886632,
+    "offroad|liq": 45.38888888888889,
+    "aviation|jet": 69.698592,
+    "shipping|meoh": 28.268166666666673,
+    "shipping|nh3": 47.11361111111111,
+    "rail_el|el": 3.762994688
+   },
+   "fuels_twh": {
+    "eFT_liquids": 0.0,
+    "e_methanol": 6.838682141657813,
+    "e_ammonia": 49.46929166666667,
+    "e_methane": 0.0,
+    "ATJ_jet_from_ethanol": 1.3875000000000002,
+    "bio_methanol_from_CH4": 21.42948452500886,
+    "waste_biomethane": 25.0,
+    "HEFA_waste_lipids": 12.0,
+    "residue_FT": 30.0,
+    "FAME_biodiesel_existing": 10.3,
+    "crop_ethanol_existing": 1.5,
+    "kelp HTL diesel/jet": 73.28610327902223,
+    "kelp ethanol": 0.0,
+    "kelp biomethane (net of fleet)": 7.144226787513291
+   },
+   "capacity_gw": {
+    "PV": 90.13414002701344,
+    "Onshore wind": 36.05962992541996,
+    "Offshore wind": 0.0,
+    "CSP": 0.0,
+    "Nuclear (life extension)": 0.0,
+    "Nuclear (new)": 0.14034772609754137
+   },
+   "kelp_by_zone_km2": {
+    "nor_shelf": 1360.5,
+    "nor_slope": 1829.1000000000001,
+    "nor_deep": 16105.153169631783
+   },
+   "marginal_eur_mwh": {
+    "dropin": 164.05792757797641,
+    "jet": 0.0,
+    "ethanol": 117.53041905955543,
+    "methane": 87.60358127668876,
+    "methanol": 156.40537191503313,
+    "ammonia": 139.73032616955862,
+    "heat": 28.683899502774633,
+    "el_flex": 56.355097442186036,
+    "el_direct": 67.87000698810726
+   },
+   "capex_beur": {
+    "PV": 40.560363012156046,
+    "Onshore wind": 41.468574414232954,
+    "Offshore wind": 0.0,
+    "CSP": 0.0,
+    "New nuclear": 1.122781808780331,
+    "Nuclear life extension": 0.0,
+    "Electrolysers": 19.631905077112012,
+    "E-fuel synthesis": 10.518301458591122,
+    "DAC": 0.0,
+    "Kelp farms": 64.35775141067441,
+    "Biorefineries": 63.67268545978488,
+    "Vessels": 17.810541387352416,
+    "ATJ plants": 0.15839041095890413,
+    "Charging and grid": 48.45410280253992,
+    "Upwelling pipes": 0.0
+   }
+  },
+  "reference_no_additions": {
+   "smr_hubs": 0,
+   "ers_km": 0,
+   "rail_tranche": 0,
+   "rail_share_cap": 0,
+   "lp_energy_beur": 56.68283445162833,
+   "smr_fixed_beur": 0.0,
+   "smr_capex_beur": 0.0,
+   "ers_infra_beur": 0.0,
+   "rail_infra_beur": 0.0,
+   "rail_capex_beur": 0,
+   "drones_net_beur": -0.1437811285544103,
+   "rail_nonenergy_beur": 0.0,
+   "supplier_beur": 56.53905332307392,
+   "salmon_margin_beur": 0.07,
+   "cascade_credit_beur": 0.0,
+   "seabass_credit_beur": 0.12327,
+   "net_beur": 56.345783323073924,
+   "vehicle_premia_beur": 5.259137277992424,
+   "vehicle_premia_ers_beur": 0.0,
+   "system_beur": 61.60492060106635,
+   "fossil_oct2026_beur": 66.51837991905556,
+   "fossil_2025_beur": 39.85629441966667,
+   "kelp_km2": 20000.0,
+   "kelp_dry_mt": 40.0,
+   "kelp_wet_mt": 307.6923076923077,
+   "kelp_hc_twh": 32.77900799999999,
+   "kelp_atlantic_km2": 20000.0,
+   "kelp_canary_km2": 0.0,
+   "kelp_med_km2": 0.0,
+   "kelp_nor_shelf_slope_km2": 3189.6000000000004,
+   "salmon_kt": 100.0,
+   "smr_el_twh": 0.0,
+   "smr_heat_twh": 0.0,
+   "ers_service_twh": 0,
+   "ers_coverage": 0.0,
+   "rail_service_twh": 0.0,
+   "bet_service_twh": 63.224055266666674,
+   "truck_liquid_twh": 63.22405526666667,
+   "electricity_twh": 338.876478445413,
+   "pv_gw": 143.43003397723655,
+   "onshore_gw": 34.37545384284274,
+   "offshore_gw": 0.0,
+   "new_nuclear_gw": 0.376444146795197,
+   "heat_pump_twh": 14.839428266666667,
+   "nuclear_steam_twh": 9.892952177777778,
+   "drones_per_km2": 1.607995162181024,
+   "drones_units": 32160,
+   "harvester_units": 307.66769427676553,
+   "harvester_heads": 307.66769427676553,
+   "lifecycle_mt": 22.000873081662252,
+   "fossil_lifecycle_mt": 184.3285025784,
+   "reduction_pct": 88.06431302055162,
+   "avoided_mt": 162.32762949673773,
+   "lifecycle_low_mt": 14.335150589848924,
+   "lifecycle_high_mt": 36.0484614463834,
+   "reduction_low_pct": 80.4433601194959,
+   "reduction_high_pct": 92.22304180344992,
+   "direct_co2_fossil_mt": 147.38099186961114,
+   "baseline_2025_lifecycle_mt": 197.357436804,
+   "avoided_vs_2025_mt": 175.35656372233774,
+   "reduction_vs_2025_pct": 88.85227056150319,
+   "ammonia_twh": 49.46929166666667,
+   "efuel_ft_twh": 40.36383820846564,
+   "methanol_twh": 28.268166666666673,
+   "drones": {
+    "per_km2": 1.607995162181024,
+    "units": 32160,
+    "unit_cost_eur_yr": 3014.5369079442703,
+    "saturation_benefit_eur_km2": 15050.954099855315,
+    "gross_benefit_beur": 0.2407283438382209,
+    "cost_beur": 0.09694721528381059,
+    "net_beur": -0.1437811285544103,
+    "fuel_avoided_twh": 1.0249573495512443
+   },
+   "ghg_by_segment": {
+    "ldv_gasoline": {
+     "fossil_mt": 28.0660380336,
+     "lowcarbon_mt": 0.9497076392524935,
+     "avoided_mt": 27.116330394347507,
+     "reduction_pct": 96.61616777503284
+    },
+    "ldv_diesel": {
+     "fossil_mt": 45.36958205936,
+     "lowcarbon_mt": 1.8571337153921836,
+     "avoided_mt": 43.51244834396782,
+     "reduction_pct": 95.906654566572
+    },
+    "hdv": {
+     "fossil_mt": 41.87961420864,
+     "lowcarbon_mt": 6.958775834789366,
+     "avoided_mt": 34.920838373850636,
+     "reduction_pct": 83.38385879076763
+    },
+    "offroad": {
+     "fossil_mt": 15.032800000000002,
+     "lowcarbon_mt": 3.6463049812875346,
+     "avoided_mt": 11.386495018712466,
+     "reduction_pct": 75.74433916976521
+    },
+    "aviation": {
+     "fossil_mt": 22.3314288768,
+     "lowcarbon_mt": 5.599218870954583,
+     "avoided_mt": 16.732210005845417,
+     "reduction_pct": 74.92673262492585
+    },
+    "shipping": {
+     "fossil_mt": 31.649039399999996,
+     "lowcarbon_mt": 2.8536906497233625,
+     "avoided_mt": 28.795348750276634,
+     "reduction_pct": 90.9833261804358
+    },
+    "rail_el": {
+     "fossil_mt": 0.0,
+     "lowcarbon_mt": 0.13604139026272843,
+     "avoided_mt": -0.13604139026272843,
+     "reduction_pct": 0.0
+    }
+   },
+   "end_use_twh": {
+    "ldv_gasoline|bev": 84.740453,
+    "ldv_diesel|bev": 136.98545307777778,
+    "hdv|bet": 63.224055266666674,
+    "hdv|liq": 10.355365319576727,
+    "hdv|ed95": 52.86868994708994,
+    "offroad|liq": 45.38888888888889,
+    "aviation|jet": 69.698592,
+    "shipping|meoh": 28.268166666666673,
+    "shipping|nh3": 47.11361111111111,
+    "rail_el|el": 3.762994688
+   },
+   "fuels_twh": {
+    "eFT_liquids": 40.36383820846564,
+    "e_methanol": 11.798584056980062,
+    "e_ammonia": 49.46929166666667,
+    "e_methane": 0.0,
+    "ATJ_jet_from_ethanol": 0.0,
+    "bio_methanol_from_CH4": 16.46958260968661,
+    "waste_biomethane": 25.0,
+    "HEFA_waste_lipids": 12.0,
+    "residue_FT": 30.0,
+    "FAME_biodiesel_existing": 10.3,
+    "crop_ethanol_existing": 1.5,
+    "kelp HTL diesel/jet": 32.77900799999999,
+    "kelp ethanol": 54.012124444444446,
+    "kelp biomethane (net of fleet)": -0.2956260854700865
+   },
+   "capacity_gw": {
+    "PV": 143.43003397723655,
+    "Onshore wind": 34.37545384284274,
+    "Offshore wind": 0.0,
+    "CSP": 0.0,
+    "Nuclear (life extension)": 0.0,
+    "Nuclear (new)": 0.376444146795197
+   },
+   "kelp_by_zone_km2": {
+    "nor_shelf": 1360.5,
+    "nor_slope": 1829.1000000000001,
+    "nor_deep": 16810.4
+   },
+   "marginal_eur_mwh": {
+    "dropin": 252.69182628185922,
+    "jet": 0.0,
+    "ethanol": 234.94459645891354,
+    "methane": 102.60358127668876,
+    "methanol": 178.90537191503313,
+    "ammonia": 139.73032616955862,
+    "heat": 28.683899502774633,
+    "el_flex": 56.355097442186036,
+    "el_direct": 67.87000698810726
+   },
+   "capex_beur": {
+    "PV": 64.54351528975644,
+    "Onshore wind": 39.531771919269154,
+    "Offshore wind": 0.0,
+    "CSP": 0.0,
+    "New nuclear": 3.011553174361576,
+    "Nuclear life extension": 0.0,
+    "Electrolysers": 40.591260426314655,
+    "E-fuel synthesis": 18.984753536509157,
+    "DAC": 0.0,
+    "Kelp farms": 66.89664,
+    "Biorefineries": 66.0,
+    "Vessels": 18.46153846153846,
+    "ATJ plants": 0.0,
+    "Charging and grid": 40.218790259725,
+    "Upwelling pipes": 0.0
+   }
+  },
+  "best_without_smr": {
+   "smr_hubs": 0,
+   "ers_km": 3000,
+   "rail_tranche": 1,
+   "rail_share_cap": 0.06,
+   "lp_energy_beur": 46.12271467606574,
+   "smr_fixed_beur": 0.0,
+   "smr_capex_beur": 0.0,
+   "ers_infra_beur": 0.5087257435024599,
+   "rail_infra_beur": 0.5241879145953776,
+   "rail_capex_beur": 8.0,
+   "drones_net_beur": -0.12396965444451259,
+   "rail_nonenergy_beur": 0.0,
+   "supplier_beur": 47.031658679719065,
+   "salmon_margin_beur": 0.07,
+   "cascade_credit_beur": 0.0,
+   "seabass_credit_beur": 0.12327,
+   "net_beur": 46.83838867971907,
+   "vehicle_premia_beur": 6.2917491417620095,
+   "vehicle_premia_ers_beur": 1.1555418475516797,
+   "system_beur": 53.13013782148108,
+   "fossil_oct2026_beur": 66.51837991905556,
+   "fossil_2025_beur": 39.85629441966667,
+   "kelp_km2": 19294.753169631782,
+   "kelp_dry_mt": 38.589506339263565,
+   "kelp_wet_mt": 296.8423564558736,
+   "kelp_hc_twh": 73.28610327902223,
+   "kelp_atlantic_km2": 19294.753169631782,
+   "kelp_canary_km2": 0.0,
+   "kelp_med_km2": 0.0,
+   "kelp_nor_shelf_slope_km2": 3189.6000000000004,
+   "salmon_kt": 100.0,
+   "smr_el_twh": 0.0,
+   "smr_heat_twh": 0.0,
+   "ers_service_twh": 59.430611950666666,
+   "ers_coverage": 0.48916405166145843,
+   "rail_service_twh": 7.586886632,
+   "bet_service_twh": 59.430611950666666,
+   "truck_liquid_twh": 0,
+   "electricity_twh": 261.428607856114,
+   "pv_gw": 90.13414002701344,
+   "onshore_gw": 42.09610992541997,
+   "offshore_gw": 0.0,
+   "new_nuclear_gw": 0.2699477260975414,
+   "heat_pump_twh": 10.641339362765082,
+   "nuclear_steam_twh": 7.094226241843389,
+   "drones_per_km2": 1.54184349367099,
+   "drones_units": 29749,
+   "harvester_units": 296.81861096699623,
+   "harvester_heads": 296.81861096699623,
+   "lifecycle_mt": 20.28164142820473,
+   "fossil_lifecycle_mt": 184.3285025784,
+   "reduction_pct": 88.99701286317432,
+   "avoided_mt": 164.04686115019527,
+   "lifecycle_low_mt": 13.264862818908485,
+   "lifecycle_high_mt": 32.34253660989498,
+   "reduction_low_pct": 82.45386027798993,
+   "reduction_high_pct": 92.80368329728792,
+   "direct_co2_fossil_mt": 147.38099186961114,
+   "baseline_2025_lifecycle_mt": 197.357436804,
+   "avoided_vs_2025_mt": 177.07579537579528,
+   "reduction_vs_2025_pct": 89.72339641381394,
+   "ammonia_twh": 49.46929166666667,
+   "efuel_ft_twh": 0.0,
+   "methanol_twh": 28.268166666666673,
+   "drones": {
+    "per_km2": 1.54184349367099,
+    "units": 29749,
+    "unit_cost_eur_yr": 3014.5369079442703,
+    "saturation_benefit_eur_km2": 14087.525873813447,
+    "gross_benefit_beur": 0.21365058894650207,
+    "cost_beur": 0.08968093450198947,
+    "net_beur": -0.12396965444451259,
+    "fuel_avoided_twh": 0.9715004266459388
+   },
+   "ghg_by_segment": {
+    "ldv_gasoline": {
+     "fossil_mt": 28.0660380336,
+     "lowcarbon_mt": 0.8661996904022757,
+     "avoided_mt": 27.199838343197726,
+     "reduction_pct": 96.91370869887199
+    },
+    "ldv_diesel": {
+     "fossil_mt": 45.36958205936,
+     "lowcarbon_mt": 1.6938356424872927,
+     "avoided_mt": 43.675746416872705,
+     "reduction_pct": 96.26658310347419
+    },
+    "hdv": {
+     "fossil_mt": 41.87961420864,
+     "lowcarbon_mt": 3.045935920360401,
+     "avoided_mt": 38.8336782882796,
+     "reduction_pct": 92.72692459585264
+    },
+    "offroad": {
+     "fossil_mt": 15.032800000000002,
+     "lowcarbon_mt": 4.449425555907544,
+     "avoided_mt": 10.583374444092458,
+     "reduction_pct": 70.40188417388947
+    },
+    "aviation": {
+     "fossil_mt": 22.3314288768,
+     "lowcarbon_mt": 6.8324804604655025,
+     "avoided_mt": 15.498948416334498,
+     "reduction_pct": 69.40419487638012
+    },
+    "shipping": {
+     "fossil_mt": 31.649039399999996,
+     "lowcarbon_mt": 3.269684910129821,
+     "avoided_mt": 28.379354489870174,
+     "reduction_pct": 89.66892843474479
+    },
+    "rail_el": {
+     "fossil_mt": 0.0,
+     "lowcarbon_mt": 0.12407924845189261,
+     "avoided_mt": -0.12407924845189261,
+     "reduction_pct": 0.0
+    }
+   },
+   "end_use_twh": {
+    "ldv_gasoline|bev": 84.740453,
+    "ldv_diesel|bev": 136.98545307777778,
+    "hdv|bet": 59.430611950666666,
+    "hdv|ers_wire": 47.544489560533336,
+    "hdv|ers_off": 11.88612239013333,
+    "hdv|rail": 7.586886632,
+    "offroad|liq": 45.38888888888889,
+    "aviation|jet": 69.698592,
+    "shipping|meoh": 28.268166666666673,
+    "shipping|nh3": 47.11361111111111,
+    "rail_el|el": 3.762994688
+   },
+   "fuels_twh": {
+    "eFT_liquids": 0.0,
+    "e_methanol": 6.838682141657813,
+    "e_ammonia": 49.46929166666667,
+    "e_methane": 0.0,
+    "ATJ_jet_from_ethanol": 1.3875000000000002,
+    "bio_methanol_from_CH4": 21.42948452500886,
+    "waste_biomethane": 25.0,
+    "HEFA_waste_lipids": 12.0,
+    "residue_FT": 30.0,
+    "FAME_biodiesel_existing": 10.3,
+    "crop_ethanol_existing": 1.5,
+    "kelp HTL diesel/jet": 73.28610327902223,
+    "kelp ethanol": 0.0,
+    "kelp biomethane (net of fleet)": 7.144226787513291
+   },
+   "capacity_gw": {
+    "PV": 90.13414002701344,
+    "Onshore wind": 42.09610992541997,
+    "Offshore wind": 0.0,
+    "CSP": 0.0,
+    "Nuclear (life extension)": 0.0,
+    "Nuclear (new)": 0.2699477260975414
+   },
+   "kelp_by_zone_km2": {
+    "nor_shelf": 1360.5,
+    "nor_slope": 1829.1000000000001,
+    "nor_deep": 16105.153169631783
+   },
+   "marginal_eur_mwh": {
+    "dropin": 164.05792757797641,
+    "jet": 0.0,
+    "ethanol": 117.53041905955543,
+    "methane": 87.60358127668876,
+    "methanol": 156.40537191503313,
+    "ammonia": 139.73032616955862,
+    "heat": 28.683899502774633,
+    "el_flex": 56.355097442186036,
+    "el_direct": 67.87000698810726
+   },
+   "capex_beur": {
+    "PV": 40.560363012156046,
+    "Onshore wind": 48.41052641423296,
+    "Offshore wind": 0.0,
+    "CSP": 0.0,
+    "New nuclear": 2.1595818087803313,
+    "Nuclear life extension": 0.0,
+    "Electrolysers": 19.631905077112012,
+    "E-fuel synthesis": 10.518301458591122,
+    "DAC": 0.0,
+    "Kelp farms": 64.35775141067441,
+    "Biorefineries": 63.67268545978488,
+    "Vessels": 17.810541387352416,
+    "ATJ plants": 0.15839041095890413,
+    "Charging and grid": 48.45410280253992,
+    "Upwelling pipes": 0.0
+   }
+  },
+  "open_least_cost_rules_off": {
+   "smr_hubs": 0,
+   "ers_km": 0,
+   "rail_tranche": 0,
+   "rail_share_cap": 0,
+   "lp_energy_beur": 42.7772369743691,
+   "smr_fixed_beur": 0.0,
+   "smr_capex_beur": 0.0,
+   "ers_infra_beur": 0.0,
+   "rail_infra_beur": 0.0,
+   "rail_capex_beur": 0,
+   "drones_net_beur": -0.17294021903647358,
+   "rail_nonenergy_beur": 0.0,
+   "supplier_beur": 42.604296755332626,
+   "salmon_margin_beur": 0.07,
+   "cascade_credit_beur": 0.0,
+   "seabass_credit_beur": 0.12327,
+   "net_beur": 42.41102675533263,
+   "vehicle_premia_beur": 7.48655103298814,
+   "vehicle_premia_ers_beur": 0.0,
+   "system_beur": 49.89757778832077,
+   "fossil_oct2026_beur": 66.51837991905556,
+   "fossil_2025_beur": 39.85629441966667,
+   "kelp_km2": 18231.20181979022,
+   "kelp_dry_mt": 36.462403639580444,
+   "kelp_wet_mt": 280.48002799677266,
+   "kelp_hc_twh": 69.24648000000002,
+   "kelp_atlantic_km2": 18231.20181979022,
+   "kelp_canary_km2": 0.0,
+   "kelp_med_km2": 0.0,
+   "kelp_nor_shelf_slope_km2": 3189.6000000000004,
+   "salmon_kt": 100.0,
+   "smr_el_twh": 0.0,
+   "smr_heat_twh": 0.0,
+   "ers_service_twh": 0,
+   "ers_coverage": 0.0,
+   "rail_service_twh": 0.0,
+   "bet_service_twh": 113.80329948,
+   "truck_liquid_twh": 12.644811053333328,
+   "electricity_twh": 227.34527099606998,
+   "pv_gw": 68.36760432335748,
+   "onshore_gw": 44.21221340782369,
+   "offshore_gw": 0.0,
+   "new_nuclear_gw": 0.25506786389077446,
+   "heat_pump_twh": 10.054775194574331,
+   "nuclear_steam_twh": 6.7031834630495535,
+   "drones_per_km2": 1.7793664893491508,
+   "drones_units": 32440,
+   "harvester_units": 280.45759138946147,
+   "harvester_heads": 280.45759138946147,
+   "lifecycle_mt": 17.52225562153483,
+   "fossil_lifecycle_mt": 184.3285025784,
+   "reduction_pct": 90.49400641982531,
+   "avoided_mt": 166.80624695686515,
+   "lifecycle_low_mt": 11.38224260102361,
+   "lifecycle_high_mt": 27.112199652786504,
+   "reduction_low_pct": 85.2913687934643,
+   "reduction_high_pct": 93.82502302041843,
+   "direct_co2_fossil_mt": 147.38099186961114,
+   "baseline_2025_lifecycle_mt": 197.357436804,
+   "avoided_vs_2025_mt": 179.83518118246516,
+   "reduction_vs_2025_pct": 91.12156303542969,
+   "ammonia_twh": 25.50720253933332,
+   "efuel_ft_twh": 0.0,
+   "methanol_twh": 0.0,
+   "drones": {
+    "per_km2": 1.7793664893491508,
+    "units": 32440,
+    "unit_cost_eur_yr": 3014.5369079442703,
+    "saturation_benefit_eur_km2": 17864.450127647484,
+    "gross_benefit_beur": 0.27073176491478007,
+    "cost_beur": 0.09779154587830652,
+    "net_beur": -0.17294021903647358,
+    "fuel_avoided_twh": 0.9701603200444989
+   },
+   "ghg_by_segment": {
+    "ldv_gasoline": {
+     "fossil_mt": 28.0660380336,
+     "lowcarbon_mt": 0.6766351660750444,
+     "avoided_mt": 27.389402867524957,
+     "reduction_pct": 97.58913187082199
+    },
+    "ldv_diesel": {
+     "fossil_mt": 45.36958205936,
+     "lowcarbon_mt": 1.3231461220286853,
+     "avoided_mt": 44.04643593733131,
+     "reduction_pct": 97.08362726309109
+    },
+    "hdv": {
+     "fossil_mt": 41.87961420864,
+     "lowcarbon_mt": 2.6290263984797724,
+     "avoided_mt": 39.250587810160226,
+     "reduction_pct": 93.72241973055857
+    },
+    "offroad": {
+     "fossil_mt": 15.032800000000002,
+     "lowcarbon_mt": 2.4938743172169193,
+     "avoided_mt": 12.538925682783082,
+     "reduction_pct": 83.41044704102417
+    },
+    "aviation": {
+     "fossil_mt": 22.3314288768,
+     "lowcarbon_mt": 5.8440255890168755,
+     "avoided_mt": 16.487403287783124,
+     "reduction_pct": 73.83048965985243
+    },
+    "shipping": {
+     "fossil_mt": 31.649039399999996,
+     "lowcarbon_mt": 4.458623054242279,
+     "avoided_mt": 27.19041634575772,
+     "reduction_pct": 85.9122957954854
+    },
+    "rail_el": {
+     "fossil_mt": 0.0,
+     "lowcarbon_mt": 0.0969249744752535,
+     "avoided_mt": -0.0969249744752535,
+     "reduction_pct": 0.0
+    }
+   },
+   "end_use_twh": {
+    "ldv_gasoline|bev": 84.740453,
+    "ldv_diesel|bev": 136.98545307777778,
+    "hdv|bet": 113.80329948,
+    "hdv|liq": 11.216239624761899,
+    "hdv|ed95": 1.4285714285714286,
+    "offroad|el": 18.15555555555556,
+    "offroad|liq": 27.233333333333334,
+    "aviation|jet": 69.698592,
+    "shipping|nh3": 24.292573846984112,
+    "shipping|lng": 37.69088888888889,
+    "shipping|liq": 13.39831504190478,
+    "rail_el|el": 3.762994688
+   },
+   "fuels_twh": {
+    "eFT_liquids": 0.0,
+    "e_methanol": 0.0,
+    "e_ammonia": 25.50720253933332,
+    "e_methane": 5.937453591165035,
+    "ATJ_jet_from_ethanol": 0.0,
+    "bio_methanol_from_CH4": 0.0,
+    "waste_biomethane": 25.0,
+    "HEFA_waste_lipids": 12.0,
+    "residue_FT": 30.0,
+    "FAME_biodiesel_existing": 10.3,
+    "crop_ethanol_existing": 1.5,
+    "kelp HTL diesel/jet": 69.24648000000002,
+    "kelp ethanol": 0.0,
+    "kelp biomethane (net of fleet)": 6.753435297723858
+   },
+   "capacity_gw": {
+    "PV": 68.36760432335748,
+    "Onshore wind": 44.21221340782369,
+    "Offshore wind": 0.0,
+    "CSP": 0.0,
+    "Nuclear (life extension)": 0.0,
+    "Nuclear (new)": 0.25506786389077446
+   },
+   "kelp_by_zone_km2": {
+    "nor_shelf": 1360.5,
+    "nor_slope": 1829.1000000000001,
+    "nor_deep": 15041.601819790223
+   },
+   "marginal_eur_mwh": {
+    "dropin": 150.11684247803657,
+    "jet": 20.570227495080726,
+    "ethanol": 137.25413569336817,
+    "methane": 146.65897160624124,
+    "methanol": 150.11684247803657,
+    "ammonia": 139.73032616955862,
+    "heat": 28.683899502774633,
+    "el_flex": 56.355097442186036,
+    "el_direct": 67.87000698810726
+   },
+   "capex_beur": {
+    "PV": 30.76542194551087,
+    "Onshore wind": 50.84404541899725,
+    "Offshore wind": 0.0,
+    "CSP": 0.0,
+    "New nuclear": 2.0405429111261957,
+    "Nuclear life extension": 0.0,
+    "Electrolysers": 10.908835587906568,
+    "E-fuel synthesis": 5.873846101587487,
+    "DAC": 0.0,
+    "Kelp farms": 60.5289665512448,
+    "Biorefineries": 60.16296600530773,
+    "Vessels": 16.82880167980636,
+    "ATJ plants": 0.0,
+    "Charging and grid": 52.46074006129834,
+    "Upwelling pipes": 0.0
+   }
+  }
+ },
+ "monte_carlo": {
+  "sweet_spot": {
+   "design": [
+    36,
+    3000,
+    1
+   ],
+   "p5_p50_p95": [
+    53.22117818025609,
+    57.914387920676916,
+    63.49871454232954
+   ],
+   "win_share": 0.248,
+   "regret_p50_p95": [
+    0.15577192161318365,
+    0.5473406920479562
+   ],
+   "regret_max": 0.9119143388399493
+  },
+  "sweet_spot_without_smr": {
+   "design": [
+    0,
+    3000,
+    1
+   ],
+   "p5_p50_p95": [
+    53.18905108411771,
+    57.8060363410503,
+    63.22320773583329
+   ],
+   "win_share": 0.534,
+   "regret_p50_p95": [
+    0.0,
+    0.2730219491783354
+   ],
+   "regret_max": 0.47099349988898354
+  },
+  "ers_only": {
+   "design": [
+    0,
+    3000,
+    0
+   ],
+   "p5_p50_p95": [
+    53.379601596361226,
+    57.952545301320434,
+    63.61684136973341
+   ],
+   "win_share": 0.218,
+   "regret_p50_p95": [
+    0.27214819730673767,
+    0.7615779500399094
+   ],
+   "regret_max": 1.0487382766917435
+  },
+  "reference_no_additions": {
+   "design": [
+    0,
+    0,
+    0
+   ],
+   "p5_p50_p95": [
+    61.64698998307192,
+    67.47227085426343,
+    75.40754456274297
+   ],
+   "win_share": 0.0,
+   "regret_p50_p95": [
+    9.864586580046424,
+    12.41295799857631
+   ],
+   "regret_max": 14.822922569784168
+  },
+  "rail_and_smr_no_ers": {
+   "design": [
+    36,
+    0,
+    1
+   ],
+   "p5_p50_p95": [
+    61.06954613024811,
+    66.94908148397386,
+    75.01136441624357
+   ],
+   "win_share": 0.0,
+   "regret_p50_p95": [
+    9.236618829278601,
+    11.779883211808851
+   ],
+   "regret_max": 14.278787246554131
+  },
+  "maximal_build": {
+   "design": [
+    72,
+    7000,
+    3
+   ],
+   "p5_p50_p95": [
+    57.2550559108828,
+    62.82858227560381,
+    69.86368929098
+   ],
+   "win_share": 0.0,
+   "regret_p50_p95": [
+    5.078411540340042,
+    7.329547918392764
+   ],
+   "regret_max": 9.103955422055037
+  }
+ },
+ "monte_carlo_ghg": {
+  "ss_lifecycle_mt": [
+   18.42086080294169,
+   21.401454205393065,
+   24.658874231077277
+  ],
+  "ss_avoided_mt": [
+   159.6696283473227,
+   162.92704837300693,
+   165.9076417754583
+  ],
+  "ss_reduction_pct": [
+   86.62232162354319,
+   88.38950357322497,
+   90.00650439553873
+  ],
+  "ss_abatement_2025_eur_t": [
+   82.20297863316227,
+   111.3896954011584,
+   145.51498363283787
+  ]
+ },
+ "note": "Completed-system design search on the learning-case national LP; vehicle premia enter only the system boundary."
+}

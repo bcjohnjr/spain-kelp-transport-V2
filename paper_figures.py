@@ -66,7 +66,7 @@ ax.imshow(np.ma.masked_equal(g, 0), origin="lower", extent=(x0, x1, y0, y1), cma
           interpolation="nearest")
 for gg in shapely.get_parts(d["land"]):
     if gg.geom_type == "Polygon":
-        xx, yy = gg.exterior.xy; ax.fill(xx, yy, color="#ecebe6", ec="#a8a7a2", lw=0.3)
+        xx, yy = gg.exterior.xy; ax.fill(xx, yy, color="#aeaeae", ec="#787e80", lw=0.3)
 ax.set_xlim(-14.0, 6.0); ax.set_ylim(34.6, 46.3); ax.set_aspect(1 / np.cos(np.radians(40)))
 ax.set_xlabel("Longitude (°)"); ax.set_ylabel("Latitude (°)")
 leg = [Patch(fc=cols[5], label=f"Kelp farms, least-cost system ({low['kelp_total_km2']:,.0f} km² incl. shelf/slope)"),

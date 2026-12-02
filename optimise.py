@@ -305,7 +305,7 @@ def solve(prm):
         co = {U[(sg, o)]: 1.0 for o in opts}
         if sg == "shipping":
             co[F["wind_assist"]] = 1.0
-        lp.eqc(co, d[sg])
+        lp.eqc(co, d[sg], "demand|" + sg)
         for o, (car, ratio, share, extra, liq) in opts.items():
             cap = share
             if prm["liquid_required"]:
@@ -429,9 +429,18 @@ def solve(prm):
         for f in ("eft", "emeoh", "enh3", "ech4"):
             lp.bounds[F[f]] = (0, 0)
 
+    # Optional model extensions (integrated sweet-spot module): each receives the assembled LP and may add
+    # variables and constraints before the solve, and post-process the summary afterwards.
+    ctx = dict(lp=lp, U=U, F=F, G=G, K=K, systems=systems, d=d, use=use, prm=prm,
+               heat=dict(nuc=heat_nuc, hp=heat_hp, eb=heat_eb, ww=heat_ww))
+    exts = prm.get("extensions", ())
+    for ext in exts:
+        ext.build(ctx)
     x, total, duals = lp.solve()
     s = summarise(x, total, duals, prm, d, systems)
     s["aviation_shifted_to_rail_twh"] = shifted
+    for ext in exts:
+        ext.post(ctx, x, duals, s)
     return s
 
 
@@ -499,7 +508,8 @@ def summarise(x, total, duals, prm, d, systems):
     ev = sum(v * OPTIONS[k.split("|")[0]][k.split("|")[1]][1] for k, v in s["end_use_twh"].items()
              if OPTIONS[k.split("|")[0]][k.split("|")[1]][0] == "el_direct")
     s["electricity_vehicles_rail_twh"] = ev
-    s["marginal_eur_mwh"] = {k: v for k, v in duals.items() if k != "co2"}
+    s["marginal_eur_mwh"] = {k: v for k, v in duals.items() if k != "co2" and not k.startswith("demand|") and not k.startswith("ext|")}
+    s["demand_marginal_eur_mwh"] = {k.split("|", 1)[1]: v for k, v in duals.items() if k.startswith("demand|")}
     s["co2_marginal_eur_t"] = duals.get("co2", 0.0)
     s["demand_twh"] = d
     s["fossil_cost_beur"] = {sc: sum(FOSSIL[sc][k] * d[k] for k in FOSSIL[sc]) / 1000 for sc in FOSSIL}

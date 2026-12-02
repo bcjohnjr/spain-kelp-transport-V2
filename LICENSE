@@ -1,6 +1,6 @@
-Code: MIT License
+Code (all files under Code/): MIT License
 
-Copyright (c) 2026 Jonathan Bily, Christoph Pahl, Patricia Valdés Bacallao
+Copyright (c) 2026 Jonathan Bily, Christoph Pahl and Patricia Valdés Bacallao
 
 Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated
 documentation files (the "Software"), to deal in the Software without restriction, including without limitation the
@@ -15,5 +15,7 @@ WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEM
 COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR
 OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
-Model outputs and figures (outputs/, paper_figures/): CC BY 4.0.
-Shipping-lane data (data/shiplanes/): Benden (2022), CC BY 4.0 (excluding Statista), doi:10.5281/zenodo.6361763.
+Data, model outputs and figures (Source_Data/, Figures/, outputs/): Creative Commons Attribution 4.0 International
+(CC BY 4.0), https://creativecommons.org/licenses/by/4.0/
+Global Shipping Lanes dataset (Code/National_Fuel_Model/data/shiplanes/): Benden (2022), CC BY 4.0.
+Natural Earth data: public domain.

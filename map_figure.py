@@ -57,7 +57,7 @@ def draw(ax, dom, extent, title):
     for g in shapely.get_parts(d["land"]):
         if g.geom_type == "Polygon":
             x, y = g.exterior.xy
-            ax.fill(x, y, color="#e9e4d8", ec="#8c8273", lw=0.4)
+            ax.fill(x, y, color="#abaaa9", ec="#6e7376", lw=0.4)
     for n, (la, lo, r) in PORTS.items():
         if extent[0] <= lo <= extent[1] and extent[2] <= la <= extent[3]:
             ax.plot(lo, la, "o", ms=2.6, color="black")

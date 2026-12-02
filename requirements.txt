@@ -5,3 +5,6 @@ pyshp>=2.3
 pyproj>=3.6
 matplotlib>=3.8
 openpyxl>=3.1
+
+pandas>=2.2
+Pillow>=10
